@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spells - Torchcrawl Rules</title>
+<meta name="theme-color" content="#202020">
+<link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../">Torchcrawl Rules</a>
+  <nav><a href="./">Spells</a></nav>
+</div></header>
+<main class="wrap">
+  <div id="listView">
+    <h1>Spells</h1>
+    <input id="q" type="search" placeholder="Search name or text" autocomplete="off" aria-label="Search spells">
+    <div class="filters">
+      <div class="group" id="fClass"><span class="lbl">Class</span></div>
+      <div class="group" id="fRank"><span class="lbl">Rank</span></div>
+    </div>
+    <select id="fSchool" aria-label="School"><option value="">All schools</option></select>
+    <div class="count" id="count" aria-live="polite"></div>
+    <ul class="results" id="results"></ul>
+  </div>
+  <article id="detailView" hidden></article>
+  <footer class="site" id="foot"></footer>
+</main>
+<script src="../assets/common.js"></script>
+<script src="spells.js"></script>
+</body></html>
