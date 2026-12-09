@@ -1,20 +1,20 @@
 (function(){
   var $=function(s){return document.querySelector(s);};
   var esc=TC.esc, rich=TC.rich, cap=TC.cap;
-  var spells=[], bySlug={}, state={q:"",cls:"",rank:0,school:""};
+  var spells=[], bySlug={}, state={q:"",cls:"",ranks:[],school:""};
 
   function mkChip(parent,label,on){
     var b=document.createElement("button");
     b.type="button"; b.className="chip"; b.textContent=label; b.setAttribute("aria-pressed","false");
     b.addEventListener("click",on); parent.appendChild(b); return b;
   }
-  function chipGroup(id,items,get,set){
+  function chipGroup(id,items,isOn,toggle){
     var el=$(id), btns=[];
     items.forEach(function(it){
-      var b=mkChip(el,it.label,function(){ set(get()===it.value ? it.off : it.value); sync(); render(); });
+      var b=mkChip(el,it.label,function(){ toggle(it.value); sync(); render(); });
       btns.push([b,it.value]);
     });
-    el._sync=function(){ btns.forEach(function(p){p[0].setAttribute("aria-pressed",String(get()===p[1]));}); };
+    el._sync=function(){ btns.forEach(function(p){p[0].setAttribute("aria-pressed",String(isOn(p[1])));}); };
   }
   function sync(){ $("#fClass")._sync(); $("#fRank")._sync(); }
 
@@ -31,7 +31,7 @@
     var toks=state.q.toLowerCase().split(/\s+/).filter(Boolean), rows=[];
     spells.forEach(function(s){
       if(state.cls && s.cls!==state.cls) return;
-      if(state.rank && s.rank!==state.rank) return;
+      if(state.ranks.length && state.ranks.indexOf(s.rank)<0) return;
       if(state.school && s.school!==state.school) return;
       var sc=toks.length? score(s,toks):0;
       if(sc>=0) rows.push([sc,s]);
@@ -96,10 +96,11 @@
     var classes=[]; spells.forEach(function(s){ if(classes.indexOf(s.cls)<0) classes.push(s.cls); });
     var ranks=[]; spells.forEach(function(s){ if(ranks.indexOf(s.rank)<0) ranks.push(s.rank); });
     ranks.sort(function(a,b){return a-b;});
-    chipGroup("#fClass",classes.map(function(c){return {label:c,value:c,off:""};}),
-      function(){return state.cls;},function(v){state.cls=v;});
-    chipGroup("#fRank",ranks.map(function(r){return {label:String(r),value:r,off:0};}),
-      function(){return state.rank;},function(v){state.rank=v;});
+    chipGroup("#fClass",classes.map(function(c){return {label:c,value:c};}),
+      function(v){return state.cls===v;},function(v){state.cls=(state.cls===v?"":v);});
+    chipGroup("#fRank",ranks.map(function(r){return {label:String(r),value:r};}),
+      function(v){return state.ranks.indexOf(v)>=0;},
+      function(v){var i=state.ranks.indexOf(v); if(i>=0) state.ranks.splice(i,1); else state.ranks.push(v);});
     var schools=[]; spells.forEach(function(s){ if(s.school && schools.indexOf(s.school)<0) schools.push(s.school); });
     schools.sort().forEach(function(sc){
       var o=document.createElement("option"); o.value=sc; o.textContent=cap(sc); $("#fSchool").appendChild(o);
