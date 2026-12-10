@@ -1,6 +1,6 @@
-const CACHE = "tcrules-0066cb5ecc";
+const CACHE = "tcrules-c2696e43a4";
 const SHELL = ["./","index.html","assets/style.css","assets/common.js","assets/icon.svg",
-  "spells/","spells/index.html","spells/spells.js","data/spells.json","manifest.webmanifest"];
+  "spells/","spells/index.html","spells/spells.js","data/spells.json","quickref/","quickref/index.html","quickref/quickref.js","quickref/quickref.css","data/quickref.json","manifest.webmanifest"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });

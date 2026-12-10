@@ -1,0 +1,1437 @@
+{
+ "source": "Torchcrawl Rules Beta 175.docx",
+ "sections": [
+  {
+   "id": "combat",
+   "title": "Combat & General",
+   "groups": [
+    {
+     "title": "Tactical Sequence",
+     "page": "p. 56",
+     "items": [
+      {
+       "num": "Missile phase"
+      },
+      {
+       "num": "Movement phase"
+      },
+      {
+       "num": "Melee/Thrown phase"
+      },
+      {
+       "num": "Magic/Other phase"
+      },
+      {
+       "num": "End-of-Round Cleanup."
+      }
+     ]
+    },
+    {
+     "title": "Actions and Movement",
+     "page": "p. 57",
+     "items": [
+      {
+       "sub": "Missile phase"
+      },
+      {
+       "bullet": "Missile Attack, 5 ft."
+      },
+      {
+       "sub": "Movement Only"
+      },
+      {
+       "bullet": "Sprint, 3x speed"
+      },
+      {
+       "bullet": "Disengage, 1x speed"
+      },
+      {
+       "sub": "Melee/Thrown phase"
+      },
+      {
+       "bullet": "Melee or Thrown Attack, 1x speed"
+      },
+      {
+       "bullet": "Charge, 1x-2x speed"
+      },
+      {
+       "bullet": "Set for Charge, 5 ft."
+      },
+      {
+       "bullet": "Grapple, 1x speed"
+      },
+      {
+       "bullet": "Shove, 1x speed"
+      },
+      {
+       "sub": "Magic/Other phase"
+      },
+      {
+       "bullet": "Cast Slow Action Spell, 5 ft."
+      },
+      {
+       "bullet": "Sustain Concentration Spell, 5 ft."
+      },
+      {
+       "bullet": "Stand from Prone, 5 ft."
+      },
+      {
+       "bullet": "Retrieve Packed Item, 5 ft."
+      },
+      {
+       "bullet": "Light Torch, 5 ft."
+      },
+      {
+       "bullet": "Pick Up Item from Ground, 1x speed"
+      },
+      {
+       "bullet": "Give Item to Another, 1x speed"
+      },
+      {
+       "bullet": "Open Door, 1x speed"
+      }
+     ]
+    },
+    {
+     "title": "Attack Check Modifiers",
+     "page": "p. 58",
+     "items": [
+      {
+       "sub": "Melee/Thrown/Missile Attacks"
+      },
+      {
+       "kv": [
+        "Target Paralyzed, Stunned or Unconscious",
+        "Adv"
+       ]
+      },
+      {
+       "kv": [
+        "Attacker Unseen or Invisible",
+        "Adv"
+       ]
+      },
+      {
+       "sub": "Melee Attacks"
+      },
+      {
+       "kv": [
+        "Target Unseen or Invisible",
+        "Disadv"
+       ]
+      },
+      {
+       "kv": [
+        "Target Prone",
+        "Adv"
+       ]
+      },
+      {
+       "kv": [
+        "Attacking into Grapple",
+        "Risk Target"
+       ]
+      },
+      {
+       "sub": "Missile/Thrown Attacks"
+      },
+      {
+       "kv": [
+        "Target Unseen or Invisible",
+        "No Attack"
+       ]
+      },
+      {
+       "kv": [
+        "Target Prone",
+        "Disadv"
+       ]
+      },
+      {
+       "kv": [
+        "Attacking into Melee or Grapple",
+        "Risk Target"
+       ]
+      },
+      {
+       "kv": [
+        "Target has Cover/Nearly Complete Cover",
+        "-4/-8"
+       ]
+      },
+      {
+       "kv": [
+        "Target at Long Range",
+        "-4"
+       ]
+      },
+      {
+       "sub": "Missile Attacks"
+      },
+      {
+       "kv": [
+        "Attacker Adjacent to Hostile Combatant",
+        "No Attack"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Other Combat Rules",
+     "page": null,
+     "items": [
+      {
+       "label": "Critical",
+       "text": "Natural 20 doubles damage (but not overage)."
+      },
+      {
+       "label": "Overage",
+       "text": "Attack check exceeds 20, excess is additional damage if attack hits."
+      },
+      {
+       "label": "Two-Weapon Fighting",
+       "text": "Min Dex 11; grants +2 to attack check."
+      },
+      {
+       "label": "Backstab",
+       "text": "Observe target for X rounds; get Xd8 bonus damage on unaware melee attack; X capped at attacker's level."
+      }
+     ]
+    },
+    {
+     "title": "Morale Summary",
+     "page": "p. 45",
+     "items": [
+      {
+       "sub": "NPCs make morale check when"
+      },
+      {
+       "label": "Lone Creature",
+       "text": "Sometimes 1st hit/ambushed (DC 5); ½ hit points (DC 10); ¾ hit points (DC 15)."
+      },
+      {
+       "label": "Group",
+       "text": "Sometimes 1st elimination/ambushed (DC 5); ½ elimination or leader elimination (DC 10); ¾ elimination (DC 15)."
+      },
+      {
+       "text": "If defending home/treasure/family, at advantage or better."
+      }
+     ]
+    },
+    {
+     "title": "Damage and Death",
+     "page": "p. 41",
+     "items": [
+      {
+       "label": "Psychic Damage",
+       "text": "Will points; if 0 then unconscious for 10 minutes and recover with 1 will point."
+      },
+      {
+       "label": "Fatigue Damage",
+       "text": "Hit points; if 0 then stay at 1 hit point but exhausted."
+      },
+      {
+       "label": "Other Damage",
+       "text": "Hit points; if 0 then apparently dead; plus equipment damage."
+      },
+      {
+       "label": "Apparently Dead",
+       "text": "Recover body within hour. Recovery check (usually DC 10) to revive with 1 hit point (or one hit die if natural 20); plus equipment damage."
+      }
+     ]
+    },
+    {
+     "title": "Spellcasting",
+     "page": "p. 103",
+     "items": [
+      {
+       "label": "Spell Check",
+       "text": "Int/Hrt check vs DC 10 + spell rank."
+      },
+      {
+       "label": "Spellburn",
+       "text": "Wizard not exhausted; take 1d3 fatigue damage per spell rank, but gain advantage on spell check."
+      },
+      {
+       "label": "Sworn Oath",
+       "text": "Cleric gains advantage on spell check but gains point of Divine Disapproval and must spend next season on pilgrimage or other service."
+      },
+      {
+       "label": "Damage/Interference",
+       "text": "Spell check at disadvantage if caster takes damage, grappled or interfered with during round."
+      },
+      {
+       "label": "Spell Saving Check",
+       "text": "Equal to spell check."
+      },
+      {
+       "label": "Concentration",
+       "text": "Sustaining spell takes the caster's action during the Magic/Other phase. Spell ends if spell is not sustained, or if caster takes damage or involuntary movement and fails a Luck saving check DC 10 + spell rank."
+      },
+      {
+       "label": "Arcane Failure",
+       "text": "Generally, Luck check DC 10 + spell rank or forget spell."
+      },
+      {
+       "label": "Arcane Crit Failure",
+       "text": "Generally, gain Arcane Corruption points and other effect; Arcane Corruption resolved at end of season."
+      },
+      {
+       "label": "Divine Failure",
+       "text": "Generally, gain point of Divine Disapproval; Divine Disapproval is penalty to future divine spell checks."
+      },
+      {
+       "label": "Divine Crit Failure",
+       "text": "Generally, Luck check DC 10 or immediate Divine Penance."
+      }
+     ]
+    },
+    {
+     "title": "Fighter, Skirmisher, Scoundrel Abilities",
+     "page": "p. 18, 21, 25",
+     "items": [
+      {
+       "label": "Mighty Deed Die",
+       "text": "Add 1d8 to Str-based attack or check and perform deed; regain 1 on killing blow. Target may get a saving check."
+      },
+      {
+       "label": "Adroit Deed Die",
+       "text": "Add 1d8 to Dex-based attack or check and perform deed; regain 1 on killing blow. Target may get a saving check."
+      },
+      {
+       "label": "Lucky Deed Die",
+       "text": "Reroll a d20 check; may do so multiple times, but each time costs double; regain 1 on natural 1 saving check or attack check."
+      }
+     ]
+    },
+    {
+     "title": "Conditions",
+     "page": "p. 43",
+     "items": [
+      {
+       "label": "Blinded",
+       "text": "Cannot see or effectively attack; grants advantage to attacks."
+      },
+      {
+       "label": "Damaged",
+       "text": "Gear less useful or useless; if damaged again then destroyed."
+      },
+      {
+       "label": "Encumbered",
+       "text": "Lightly encumbered, ¾ speed; Heavily encumbered, ½ speed."
+      },
+      {
+       "label": "Exhausted",
+       "text": "Disadvantage on attack checks, spell checks, saving checks and Str- and Dex-based ability checks. ½ speed in combat; 1/3 in travel."
+      },
+      {
+       "label": "Frightened",
+       "text": "Disadvantage on attack checks, ability checks and morale checks if fear source is visible; cannot willingly move closer to source of fear."
+      },
+      {
+       "label": "Invisible",
+       "text": "Advantage on attack checks; grants disadvantage on melee attack checks and no thrown/missile targeting."
+      },
+      {
+       "label": "On Fire",
+       "text": "1d4 fire damage at the end of round; DC 10 Luck check to extinguish."
+      },
+      {
+       "label": "Paralyzed",
+       "text": "Cannot speak, move or act; grants advantage on attack check and critical if melee; fails Dex saving checks."
+      },
+      {
+       "label": "Prone",
+       "text": "May only move 5 ft. and stand; grants advantage to melee attack checks and disadvantage to thrown/missile attack checks."
+      },
+      {
+       "label": "Restrained",
+       "text": "Cannot move; disadvantage on attack checks and Dex saving checks."
+      },
+      {
+       "label": "Slowed",
+       "text": "At most 1 attack per round; half speed; disadvantage on Dex saving checks; resolve actions after others."
+      },
+      {
+       "label": "Stunned",
+       "text": "Briefly cannot move or act; disadvantage on Dex saving checks and grants advantage on attack checks."
+      },
+      {
+       "label": "Unconscious",
+       "text": "Cannot speak, move or act; fall prone; grants advantage on all attack checks and critical if melee; fails Dex saving checks."
+      }
+     ]
+    },
+    {
+     "title": "Flight, Pursuit and Evasion",
+     "page": "p. 62",
+     "items": [
+      {
+       "text": "Fleeing group decides to flee at beginning of round."
+      },
+      {
+       "text": "Other group decides whether to pursue; may require morale check."
+      },
+      {
+       "text": "If slowest member of one group is faster than the slowest member of the other, then that group automatically succeeds; may break into several groups."
+      },
+      {
+       "text": "The slowest member of each group makes 3 Luck checks. 2 out of 3 checks evades/catches the other group."
+      },
+      {
+       "text": "Between Luck checks, the groups may split up, drop food/treasure, etc."
+      }
+     ]
+    },
+    {
+     "title": "Miscellaneous",
+     "page": null,
+     "items": [
+      {
+       "label": "Silent Movement",
+       "text": "Dex check; no heavy weapons or heavy/medium armor."
+      },
+      {
+       "label": "Hide in Shadows",
+       "text": "Dex check; no heavy weapons or heavy/medium armor."
+      },
+      {
+       "label": "Falling",
+       "text": "1d8 bludgeoning per 10 ft. Luck check for half damage; DC 10 + 1/10 ft."
+      },
+      {
+       "label": "Spending Luck",
+       "text": "Permanently lose 1 point of Luck to reroll a d20 check."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wilderness",
+   "title": "Wilderness",
+   "groups": [
+    {
+     "title": "Wilderness Procedure",
+     "page": "p. 67",
+     "items": [
+      {
+       "num": "Determine Weather"
+      },
+      {
+       "num": "Calculate Travel Points/Declare Incidental Travel Activities"
+      },
+      {
+       "num": "Spend Travel Points to Travel and Explore"
+      },
+      {
+       "num": "Determine Success of Incidental Travel Activities"
+      },
+      {
+       "num": "Eat Rations"
+      },
+      {
+       "num": "Camp and Make Rest Checks"
+      }
+     ]
+    },
+    {
+     "title": "Travel Points",
+     "page": "p. 67",
+     "items": [
+      {
+       "label": "Base",
+       "sub": "Take slowest amount for company"
+      },
+      {
+       "kv": [
+        "On Foot",
+        "6"
+       ]
+      },
+      {
+       "kv": [
+        "Mount, Horse",
+        "8"
+       ]
+      },
+      {
+       "kv": [
+        "Mount, Mule",
+        "6"
+       ]
+      },
+      {
+       "kv": [
+        "Vehicle, Carriage",
+        "8"
+       ]
+      },
+      {
+       "kv": [
+        "Vehicle, Cart",
+        "6"
+       ]
+      },
+      {
+       "kv": [
+        "Vehicle, Wagon",
+        "6 (2 team) or 8 (4 team)"
+       ]
+      },
+      {
+       "text": "Modifiers."
+      },
+      {
+       "kv": [
+        "Forced March",
+        "133% of base"
+       ]
+      },
+      {
+       "kv": [
+        "Lightly Encumbered",
+        "75% of base"
+       ]
+      },
+      {
+       "kv": [
+        "Heavily Encumbered",
+        "50% of base"
+       ]
+      },
+      {
+       "kv": [
+        "Exhausted",
+        "33% of base"
+       ]
+      },
+      {
+       "label": "Mount",
+       "text": "If mounted, make DC 5 Str saving check or take 1d4 fatigue damage; Horsemanship skill avoids."
+      }
+     ]
+    },
+    {
+     "title": "Travel/Exploration Cost",
+     "page": "p. 67",
+     "items": [
+      {
+       "table": {
+        "head": [
+         "2 points",
+         "3 points",
+         "4 points",
+         "6 points"
+        ],
+        "rows": [
+         [
+          "Meadows",
+          "Lt. Forest",
+          "Bog",
+          "Thorny Forest"
+         ],
+         [
+          "Farmland",
+          "Rolling Hills",
+          "Dense Forest",
+          "Mountains"
+         ],
+         [
+          "Road",
+          "",
+          "Craggy Hills",
+          "Swamp"
+         ]
+        ],
+        "note": ""
+       }
+      }
+     ]
+    },
+    {
+     "title": "Weather",
+     "page": "p. 70",
+     "items": [
+      {
+       "table": {
+        "head": [
+         "",
+         "Spring",
+         "Summer",
+         "Autumn",
+         "Winter"
+        ],
+        "rows": [
+         [
+          "1-5",
+          "Same as Prior Day"
+         ],
+         [
+          "6-15",
+          "Clear",
+          "Clear",
+          "Clear",
+          "Clear"
+         ],
+         [
+          "16",
+          "Misty*",
+          "Clear",
+          "Misty*",
+          "Light Snow†"
+         ],
+         [
+          "17",
+          "Misty*",
+          "Clear",
+          "Misty*",
+          "Light Snow†"
+         ],
+         [
+          "18",
+          "Gentle Rain†",
+          "Hot",
+          "Gentle Rain†",
+          "Hvy Snow‡*¤"
+         ],
+         [
+          "19",
+          "Gentle Rain†",
+          "Gentle Rain†",
+          "Gentle Rain†",
+          "Hvy Snow‡*¤"
+         ],
+         [
+          "20",
+          "Hvy Rains‡*",
+          "Storm‡*¤",
+          "Hvy Rains‡*",
+          "Hailstorm‡*¤"
+         ]
+        ],
+        "note": "† light precipitation; ‡ heavy precipitation; * poor visibility; ¤ difficult travel – reduce travel points by one-third"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Incidental Travel Activities",
+     "page": "p. 68",
+     "items": [
+      {
+       "label": "Lookout",
+       "text": "Active watch for potential threats."
+      },
+      {
+       "label": "Find Shelter",
+       "text": "Look for natural shelter. Int check; req Camping skill."
+      },
+      {
+       "label": "Fishing",
+       "text": "Int results x2 days rations; req Fishing skill and gear."
+      },
+      {
+       "label": "Foraging",
+       "text": "Int results days rations; req Foraging skill."
+      },
+      {
+       "label": "Gather Firewood",
+       "text": "1 night. Some terrain, DC 10 Int check; req gear."
+      },
+      {
+       "label": "Gather Herbs",
+       "text": "Int results check doses (at disadvantage if searching for specific herb); req herbalism skill."
+      },
+      {
+       "label": "Hunting",
+       "text": "Int result check locate game animals (x2 with Tracking skill); make ranged attack for each game animal. 1d6 rations per result; req Hunting and gear."
+      },
+      {
+       "label": "Mapmaking",
+       "text": "Create permanent map; avoid getting lost; req Cartography skill and gear."
+      }
+     ]
+    },
+    {
+     "title": "Eating",
+     "page": "p. 70",
+     "items": [
+      {
+       "text": "1 ration per day per creature."
+      },
+      {
+       "text": "Failure to eat creates disadvantage on rest check; if fail to eat for 3 + Str mod days, take 1d4 untyped damage each day."
+      }
+     ]
+    },
+    {
+     "title": "Feasting",
+     "page": "p. 70",
+     "items": [
+      {
+       "text": "All day activity prepared by character with cooking skill."
+      },
+      {
+       "text": "Requires fresh meat or fish (hunted), fresh vegetables (foraged), cooking gear and fire. Plus alcohol, exotic spices or rare/supernatural meat."
+      },
+      {
+       "text": "Characters regain hit points (1 roll) and will points (2 rolls), advantage on rest checks for 3 nights, and may grant special effect from rare/supernatural meat."
+      }
+     ]
+    },
+    {
+     "title": "Camping/Rest Checks",
+     "page": "p. 71",
+     "items": [
+      {
+       "text": "Str check with DC based on season and conditions. Failure: 1d4 fatigue damage. Success: clear exhausted condition."
+      },
+      {
+       "sub": "S= Shelter; F=Fire; B= Bedding"
+      },
+      {
+       "table": {
+        "head": [
+         "S",
+         "F",
+         "B",
+         "Summer DC",
+         "Autumn/Spring DC",
+         "Winter DC"
+        ],
+        "rows": [
+         [
+          "Yes",
+          "Yes",
+          "Yes",
+          "Auto",
+          "0",
+          "5"
+         ],
+         [
+          "Yes",
+          "Yes",
+          "No",
+          "0",
+          "5",
+          "10"
+         ],
+         [
+          "Yes",
+          "No",
+          "Yes",
+          "0",
+          "5",
+          "10"
+         ],
+         [
+          "Yes",
+          "No",
+          "No",
+          "5",
+          "10",
+          "15"
+         ],
+         [
+          "No",
+          "Yes",
+          "Yes",
+          "0",
+          "5",
+          "10"
+         ],
+         [
+          "No",
+          "Yes",
+          "No",
+          "5",
+          "10",
+          "15"
+         ],
+         [
+          "No",
+          "No",
+          "Yes",
+          "5",
+          "10",
+          "15"
+         ],
+         [
+          "No",
+          "No",
+          "No",
+          "10",
+          "15",
+          "20"
+         ]
+        ],
+        "note": ""
+       }
+      }
+     ]
+    },
+    {
+     "title": "Camping/Rest Check Modifiers",
+     "page": "p. 71",
+     "items": [
+      {
+       "kv": [
+        "Camping Skill",
+        "Adv"
+       ]
+      },
+      {
+       "kv": [
+        "Spent Day Resting",
+        "Adv"
+       ]
+      },
+      {
+       "kv": [
+        "Recently Feasted",
+        "Adv"
+       ]
+      },
+      {
+       "kv": [
+        "Did Not Eat",
+        "Disadv"
+       ]
+      },
+      {
+       "kv": [
+        "Sleep Interrupted",
+        "Disadv"
+       ]
+      },
+      {
+       "kv": [
+        "Precipitation/Heavy Precipitation with No Shelter",
+        "-4/-8"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "settlements",
+   "title": "Settlements",
+   "groups": [
+    {
+     "title": "Rest and Recovery",
+     "page": "p. 73",
+     "items": [
+      {
+       "label": "Night's Rest",
+       "text": "Recover 1 hit point, will point and use of major class ability."
+      },
+      {
+       "label": "Week's Rest",
+       "text": "Recover all hit points, will points, and uses of major class ability."
+      }
+     ]
+    },
+    {
+     "title": "Shopping",
+     "page": "p. 74",
+     "items": [
+      {
+       "text": "Availability depends on settlement size."
+      }
+     ]
+    },
+    {
+     "title": "Services",
+     "page": "p. 95",
+     "items": [
+      {
+       "label": "Sell Used Equipment",
+       "text": "50% of sale price."
+      },
+      {
+       "label": "Repair Equipment",
+       "text": "Cost 50% of sale price."
+      },
+      {
+       "label": "Lending",
+       "text": "Collateral equal to 2x principal; 10% interest per month."
+      },
+      {
+       "label": "Banking/Bailment",
+       "text": "Deposit or bail. Cost part of living expenses."
+      },
+      {
+       "label": "Exchange Coins/Gems/Jewelry",
+       "text": "Cost part of living expenses. Availability depends on settlement size."
+      },
+      {
+       "label": "Sell Art Objects",
+       "text": "50% of sale price. Availability depends on settlement size."
+      },
+      {
+       "label": "Herbalist Identify Herbs/Fungi",
+       "text": "1 sp."
+      },
+      {
+       "label": "Herbalist Identify Potions",
+       "text": "Herbalist Potions only. 10 sp."
+      },
+      {
+       "label": "Alchemist Identify Potions",
+       "text": "Alchemical Potions only. 50 sp."
+      },
+      {
+       "label": "Divine Spellcasting",
+       "text": "Depends on relationship with Church (including tithing). Cost part of living expenses."
+      },
+      {
+       "label": "Sage General Question",
+       "text": "Immediate. 250 sp for answer if known, else 50 sp for suggestion."
+      },
+      {
+       "label": "Sage Specific Question",
+       "text": "25% Immediate; 25% answer after 1-3 weeks. Costs 2,500 sp per day (minimum 1 day); no charge if answer not found."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seasons",
+   "title": "Seasons",
+   "groups": [
+    {
+     "title": "Seasonal Procedure",
+     "page": "p. 99",
+     "items": [
+      {
+       "num": "Pay Living Expenses. 250 sp per level"
+      },
+      {
+       "num": "Optionally, Pay Tithes. 50 sp per level"
+      },
+      {
+       "num": "Funerals"
+      },
+      {
+       "num": "Recruit Additional Characters"
+      },
+      {
+       "num": "Arcane Corruption"
+      },
+      {
+       "num": "Seasonal Activity"
+      }
+     ]
+    },
+    {
+     "title": "Funerals",
+     "page": "p. 99",
+     "items": [
+      {
+       "text": "Survivors may gain half the deceased's experience points by arranging for an elaborate funeral taking substantially all of its wealth and possessions."
+      }
+     ]
+    },
+    {
+     "title": "Recruiting",
+     "page": "p. 100",
+     "items": [
+      {
+       "bullet": "Hrt results check to determine number of recruits available (50% in large town; 25% in small town; 12.5% in village). Adjusted for reputation, including generosity and lethality."
+      },
+      {
+       "bullet": "Int check: each point over 10 is one hint."
+      }
+     ]
+    },
+    {
+     "title": "Arcane Corruption",
+     "page": "p. 100 and 105",
+     "items": [
+      {
+       "text": "Luck check DC 10 + current Arcane Corruption points"
+      },
+      {
+       "bullet": "Success: Lose 1 Arcane Corruption point"
+      },
+      {
+       "bullet": "Critical Success (nat. 20): Lose all Arcane Corruption points"
+      },
+      {
+       "bullet": "Failure: Roll 1d20 + Arcane Corruption points and consult table."
+      },
+      {
+       "bullet": "Critical Failure (nat. 1 or modified 0 or below): Double Arcane Corruption points, and roll 1d20 + Arcane Corruption points and consult table."
+      }
+     ]
+    },
+    {
+     "title": "Seasonal Activity",
+     "page": "p. 100",
+     "items": [
+      {
+       "text": "Each season, each character (other than 0-level characters) does one activity:"
+      },
+      {
+       "bullet": "Small Jobs Character earns enough to cover living expenses."
+      },
+      {
+       "bullet": "Gain Level Character if sufficient experience points gains a level."
+      },
+      {
+       "bullet": "Join Group Character joins a group as an affiliate (p. 46)."
+      },
+      {
+       "bullet": "Learn Skill Character attempts to learn a skill from private tutor or affiliate group (p.45)."
+      },
+      {
+       "bullet": "Pilgrimage Character takes pilgrimage, often to fulfill oath or Divine Penance."
+      },
+      {
+       "bullet": "Hospice Care Reroll maximum hit points and will points, taking higher. Cost 100 sp/level."
+      },
+      {
+       "bullet": "Search for Arcane Spell Luck check DC 10 +2x spell rank. Cost per table."
+      },
+      {
+       "bullet": "Search for Song Spell Luck check DC 5."
+      },
+      {
+       "bullet": "Scribe Arcane/Divine Scrolls Cost per table. Req. writing skill."
+      },
+      {
+       "bullet": "Brew Potions Cost per formula. Req. formula and alchemy/herbalism skill."
+      },
+      {
+       "bullet": "Other Cultivate Relationship; Gather Information; Craft Magic Item; Create New Arcane Spell; Drill Mercenaries; etc."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gear",
+   "title": "Armor & Weapons",
+   "groups": [
+    {
+     "title": "Armor",
+     "page": null,
+     "items": [
+      {
+       "table": {
+        "head": [
+         "Armor",
+         "Armor Class",
+         "Slots*",
+         "Min Str",
+         "Properties"
+        ],
+        "rows": [
+         [
+          "No Armor",
+          "10 + Dex mod.",
+          "-",
+          "-",
+          "Sleep"
+         ],
+         [
+          "Light",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Light Armor",
+          "12 + Dex mod.",
+          "2",
+          "-",
+          "Sleep"
+         ],
+         [
+          "Buckler Shield",
+          "+1",
+          "1",
+          "7",
+          ""
+         ],
+         [
+          "Medium",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Medium Armor",
+          "14 + Dex mod. (max ±2)",
+          "4",
+          "11",
+          "No Stealth"
+         ],
+         [
+          "Shield",
+          "+2",
+          "2",
+          "11",
+          "No Stealth"
+         ],
+         [
+          "Heavy",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Heavy Armor",
+          "16",
+          "6",
+          "13",
+          "No Stealth"
+         ],
+         [
+          "Greatshield",
+          "+3",
+          "3",
+          "15",
+          "No Stealth"
+         ]
+        ],
+        "note": "* Double if carried instead of worn Damaged armor grants ½ AC bonus and destroyed if attacked with natural 20."
+       }
+      }
+     ]
+    },
+    {
+     "title": "Melee/Thrown Weapons",
+     "page": null,
+     "items": [
+      {
+       "table": {
+        "head": [
+         "Melee/Thrown Weapons",
+         "Damage",
+         "Slots",
+         "Min Str",
+         "Attack Check",
+         "Properties"
+        ],
+        "rows": [
+         [
+          "Light",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Cudgel",
+          "1d3 bludgeoning",
+          "½",
+          "-",
+          "Str or Dex",
+          "Offhand"
+         ],
+         [
+          "Torch",
+          "1d3 fire",
+          "½",
+          "-",
+          "Str or Dex",
+          "Offhand, Special"
+         ],
+         [
+          "Dagger",
+          "1d4 piercing",
+          "½",
+          "-",
+          "Str or Dex",
+          "Offhand, Thrown (20/40)"
+         ],
+         [
+          "Dart",
+          "1d4 piercing",
+          "½",
+          "-",
+          "Str or Dex",
+          "Thrown (20/40)"
+         ],
+         [
+          "Handaxe",
+          "1d6 slashing",
+          "1",
+          "5",
+          "Str or Dex",
+          "Offhand, Thrown (20/40)"
+         ],
+         [
+          "Shortsword",
+          "1d6 slashing",
+          "1",
+          "5",
+          "Str or Dex",
+          ""
+         ],
+         [
+          "Medium",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Club",
+          "1d4 bludgeoning",
+          "1",
+          "7",
+          "Str",
+          ""
+         ],
+         [
+          "Mace",
+          "1d6 bludgeoning",
+          "1",
+          "7",
+          "Str",
+          ""
+         ],
+         [
+          "Quarterstaff",
+          "1d6 bludgeoning",
+          "2",
+          "7",
+          "Str or Dex",
+          "Special, Two-Handed"
+         ],
+         [
+          "Javelin",
+          "1d6 piercing",
+          "1",
+          "9",
+          "Str",
+          "Thrown (30/60)"
+         ],
+         [
+          "Warhammer",
+          "1d8 bludgeoning*",
+          "1",
+          "11",
+          "Str",
+          ""
+         ],
+         [
+          "Battleaxe",
+          "1d8 slashing*",
+          "1",
+          "11",
+          "Str",
+          ""
+         ],
+         [
+          "Longsword",
+          "1d8 slashing*",
+          "1",
+          "9",
+          "Str",
+          ""
+         ],
+         [
+          "Heavy",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Spear",
+          "1d6 piercing*",
+          "2",
+          "9",
+          "Str",
+          "Thrown (30/60), No Stealth"
+         ],
+         [
+          "Longspear",
+          "1d8 piercing*",
+          "3",
+          "11",
+          "Str",
+          "Reach, Special, No Stealth"
+         ],
+         [
+          "Greatclub",
+          "1d10 bludgeoning",
+          "2",
+          "11",
+          "Str",
+          "Two-Handed, No Stealth"
+         ],
+         [
+          "Polearm",
+          "1d10 slashing",
+          "3",
+          "13",
+          "Str",
+          "Reach, Two-Handed, No Stealth"
+         ],
+         [
+          "Greataxe",
+          "1d12 slashing",
+          "2",
+          "13",
+          "Str",
+          "Two-handed, No Stealth"
+         ],
+         [
+          "Greatsword",
+          "1d12 slashing",
+          "2",
+          "13",
+          "Str",
+          "Two-handed, No Stealth"
+         ]
+        ],
+        "note": "* Increase by 1 damage die if used two-handed"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Missile Weapons",
+     "page": null,
+     "items": [
+      {
+       "table": {
+        "head": [
+         "Missile Weapons",
+         "Damage",
+         "Slots",
+         "Min Str",
+         "Attack Check",
+         "Properties"
+        ],
+        "rows": [
+         [
+          "Light",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Sling",
+          "1d4 bludgeoning",
+          "1",
+          "-",
+          "Dex",
+          "Missile (40/80)"
+         ],
+         [
+          "Medium",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Shortbow",
+          "1d6 piercing",
+          "2",
+          "5",
+          "Dex",
+          "Missile (40/80), Two-Handed"
+         ],
+         [
+          "Longbow",
+          "1d8 piercing",
+          "2",
+          "11",
+          "Dex",
+          "Missile (60/120), Two-Handed"
+         ],
+         [
+          "Ammunition",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Arrows (6)",
+          "1",
+          "",
+          "",
+          ""
+         ],
+         [
+          "Slingstones (12)",
+          "½",
+          "",
+          "",
+          ""
+         ]
+        ],
+        "note": ""
+       }
+      }
+     ]
+    },
+    {
+     "title": "Splash Weapons",
+     "page": null,
+     "items": [
+      {
+       "table": {
+        "head": [
+         "Splash Weapons",
+         "Damage",
+         "Slots",
+         "Min Str",
+         "Attack Check",
+         "Properties"
+        ],
+        "rows": [
+         [
+          "Acid",
+          "1d4 acid damage for 4 rounds",
+          "½",
+          "-",
+          "Dex",
+          "Thrown (20/40), Improvised, Touch Attack"
+         ],
+         [
+          "Holy Water",
+          "1d12 untyped vs undead, demon and faerie",
+          "½",
+          "-",
+          "Dex",
+          "Thrown (20/40), Improvised, Touch Attack"
+         ],
+         [
+          "Oil",
+          "1d6 fire damage for 2 rounds",
+          "½",
+          "-",
+          "Dex",
+          "Thrown (20/40), Improvised, Touch Attack"
+         ]
+        ],
+        "note": "Damaged weapons have a -2 penalty and destroyed if attack check with natural 1."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
