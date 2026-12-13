@@ -67,6 +67,7 @@
     el.onclick=function(e){var b=e.target.closest("button");if(!b)return;state.sec=b.dataset.id;tabs();render();};
   }
   $("q").addEventListener("input",function(e){state.q=e.target.value;render();});
+  var hm=location.hash.match(/^#q=(.*)$/); if(hm){state.q=decodeURIComponent(hm[1]);$("q").value=state.q;}
   fetch("../data/quickref.json").then(function(r){return r.json();}).then(function(d){
     data=d;tabs();render();
     $("foot").textContent="From the Torchcrawl rules Quick Reference Sheet ("+d.source.replace(/\.docx$/,"")+"). Page numbers refer to the rulebook.";
