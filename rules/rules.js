@@ -3,9 +3,8 @@
   var R=null, gear=[], P={}, readable=[], bm={}, heads={}, units=[], spells=[], qr=null, chapters=[];
   var PLANNED={"Shopping":1,"Services":1,"Retainers":1,"Common Herbs":1};
   var qNow="";
-  var SCOPE=document.body.getAttribute("data-scope")||"rules", SS="shopping-and-services";
-  function secOf(pg){return pg.chapter_id===SS?"services":"rules";}
-  function ph(pg,el,q){return (secOf(pg)===SCOPE?"":"../"+secOf(pg)+"/")+"#/"+pg.id+(el?"/"+el:"")+(q?"?q="+encodeURIComponent(q):"");}
+  var GEAR_CH="gear", gearIdx={};
+  function ph(pg,el,q){return "#/"+pg.id+(el?"/"+el:"")+(q?"?q="+encodeURIComponent(q):"");}
 
   function isStub(pg){return !pg.blocks.length;}
   function listed(pg){return pg.blocks.length||pg.ext||PLANNED[pg.title];}
@@ -76,7 +75,8 @@
       if(sub){ h+='<tr class="sub"><td colspan="'+ncol+'">'+inl(r.c[0].n.length?r.c[0].n:(r.c.filter(function(c){return c.n.length;})[0]||{n:[]}).n,terms)+"</td></tr>"; return; }
       h+="<tr>"+r.c.map(function(c,ci){
         var tag=isHead?"th":"td", body=inl(c.n,terms);
-        if(!isHead&&ci===0&&labels){var tx=ptext(c.n).toLowerCase();if(labels[tx])body='<a class="nm" href="#/'+esc(pgid)+'/'+labels[tx]+'">'+body+"</a>";}
+        if(!isHead&&ci===0){var gx=gearIdx[pgid]&&gearIdx[pgid][ptext(c.n).toLowerCase().replace(/\*/g,"").trim()];if(gx){body='<a class="nm" href="../shopping/#'+esc(gx)+'" title="Open in the gear catalog">'+body+"</a>";}}
+        if(!isHead&&ci===0&&labels&&body.indexOf('class="nm"')<0){var tx=ptext(c.n).toLowerCase();if(labels[tx])body='<a class="nm" href="#/'+esc(pgid)+'/'+labels[tx]+'">'+body+"</a>";}
         return "<"+tag+(c.cs?' colspan="'+c.cs+'"':"")+(c.rs?' rowspan="'+c.rs+'"':"")+">"+body+"</"+tag+">";
       }).join("")+"</tr>";
     });
@@ -93,6 +93,8 @@
       if(b.h){
         var lv=b.h<=3?2:3;
         h+='<h'+lv+' class="sec" id="'+esc(b.id)+'"><a class="hl" href="'+esc(ph(pg,b.id))+'" title="Link to this heading">'+esc(b.s)+'</a></h'+lv+'>';
+        var kx=pg.chapter_id===GEAR_CH&&gearIdx[pg.id]&&gearIdx[pg.id][b.s.toLowerCase().trim()];
+        if(kx) h=h.replace(/<\/h(\d)>$/,' <a class="nm" href="../shopping/#'+esc(kx)+'">(gear entry)</a></h$1>');
       } else if(b.p){
         if(b.k==="sheet"){sheet+="<div>"+inl(b.p,terms)+"</div>";return;}
         h+='<p id="'+id+'"'+(b.k==="block-normal"?' class="blk"':"")+">"+bmSpans(b)+inl(b.p,terms)+"</p>";
@@ -184,7 +186,7 @@
       h+='<p class="note"><a href="../spells/">Open the full spell search</a></p>';
     }
     if(r.gear.length){
-      h+='<h2 class="rh">Gear and Shopping</h2>';
+      h+='<h2 class="rh">Gear</h2>';
       r.gear.forEach(function(g){h+='<div class="res"><a class="rt" href="../shopping/#'+esc(g.id)+'">'+hlText(g.name,r.terms)+'</a><span class="ch">'+esc(g.cat)+(g.cost?" \u00B7 "+esc(g.cost):"")+"</span></div>";});
       h+='<p class="note"><a href="../shopping/">Open the full gear search</a></p>';
     }
@@ -214,12 +216,7 @@
 
   // ---------- views ----------
   function home(){
-    if(SCOPE==="services"){
-      var h='<h1>Shopping and Services</h1><p class="lead">The full rules text for shopping and services. To search items by name, see the <a href="../shopping/">gear catalog</a>. Use the box above, or pick a section.</p><div class="cards">';
-      readable.forEach(function(pg){h+='<a class="card" href="'+esc(ph(pg))+'"><h2>'+esc(pg.title)+"</h2></a>";});
-      return h+"</div>";
-    }
-    var h='<h1>Torchcrawl Rules</h1><p class="lead">The Beta 1.75 rules, searchable. Use the box above, or pick a chapter. Gear, herbs, services and retainers are under <a href="../shopping/">Shopping and Services</a> (item search) and <a href="../services/">its full text</a>.</p><div class="cards">';
+    var h='<h1>Torchcrawl Rules</h1><p class="lead">The Beta 1.75 rules, searchable. Use the box above, or pick a chapter. To look up a single item, use the <a href="../shopping/">gear search</a>.</p><div class="cards">';
     chapters.forEach(function(c){
       var first=c.pages.filter(function(p){return !isStub(p);})[0];
       if(!first) return;
@@ -235,6 +232,7 @@
       else h+='<p class="note">This section will be published separately; it is not part of the online reader yet.</p>';
       return h;
     }
+    if(pg.chapter_id===GEAR_CH) h+='<p class="note">Item names link to the <a href="../shopping/">gear search</a>, where you can look up any item.</p>';
     h+=pageHtml(pg,terms);
     h+='<nav class="pn">';
     h+=i>0?'<a href="'+esc(ph(readable[i-1]))+'">← '+esc(readable[i-1].title)+"</a>":"<span></span>";
@@ -250,9 +248,8 @@
       qNow=decodeURIComponent(parts.slice(1).join("/")); $("q").value=qNow;
       main.innerHTML=searchHtml(qNow); sidebar(""); document.title="Search - Torchcrawl Rules"; window.scrollTo(0,0); return;
     }
-    if(!parts.length){ main.innerHTML=home(); sidebar(""); document.title=(SCOPE==="services"?"Shopping and Services":"Rules")+" - Torchcrawl"; window.scrollTo(0,0); return; }
+    if(!parts.length){ main.innerHTML=home(); sidebar(""); document.title="Rules - Torchcrawl"; window.scrollTo(0,0); return; }
     var pg=P[parts[0]];
-    if(pg&&secOf(pg)!==SCOPE){ location.replace(ph(pg,parts[1],q)); return; }
     if(!pg){ main.innerHTML='<h1>Not found</h1><p><a href="#/">Back to contents</a></p>'; sidebar(""); return; }
     main.innerHTML=pageView(pg,q); sidebar(pg.id); document.title=pg.title+" - Torchcrawl Rules";
     var el=parts[1]&&document.getElementById(parts[1]);
@@ -271,9 +268,10 @@
     R.pages.forEach(function(p){
       if(!cm[p.chapter_id]){cm[p.chapter_id]={title:p.chapter,pages:[]};chapters.push(cm[p.chapter_id]);}
       cm[p.chapter_id].pages.push(p);
-      if(!isStub(p)&&secOf(p)===SCOPE) readable.push(p);
+      if(!isStub(p)) readable.push(p);
     });
-    chapters=chapters.filter(function(c){return c.pages.some(listed)&&(c.pages[0].chapter_id===SS)===(SCOPE==="services");});
+    chapters=chapters.filter(function(c){return c.pages.some(listed);});
+    gear.forEach(function(g){(gearIdx[g.page]=gearIdx[g.page]||{})[g.name.toLowerCase().replace(/\*/g,"").trim()]=g.id;});
     buildUnits();
     $("foot").textContent="From "+R.meta.source.replace(/\.docx$/,"")+". Generated automatically from the rules document.";
     route();

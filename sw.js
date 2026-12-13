@@ -1,4 +1,4 @@
-const CACHE = "tcrules-96ab7a9d9d";
+const CACHE = "tcrules-06178122e2";
 const SHELL = ["./","index.html","assets/style.css","assets/common.js","assets/icon.svg",
   "spells/","spells/index.html","spells/spells.js","data/spells.json","shopping/","shopping/index.html","shopping/gear.js","services/","services/index.html","data/gear.json","rules/","rules/index.html","shopping/","shopping/index.html","rules/rules.js","rules/rules.css","data/rules.json","quickref/","quickref/index.html","quickref/quickref.js","quickref/quickref.css","data/quickref.json","manifest.webmanifest"];
 self.addEventListener("install", e => {

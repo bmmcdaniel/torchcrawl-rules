@@ -113,7 +113,7 @@
     if(it.props){
       h+='<section class="sec"><h3>Properties</h3>'+it.props.map(function(p){return '<p><b>'+esc(p.name)+'.</b></p>'+blocksHtml(p.blocks);}).join("")+'</section>';
     }
-    h+='<p class="note"><a href="../services/#/'+esc(it.page)+'">See this section in the full rules text</a></p>';
+    h+='<p class="note"><a href="../rules/#/'+esc(it.page)+'">See this section in the rules</a></p>';
     return h;
   }
   function route(){
@@ -122,7 +122,7 @@
       $("#detailView").innerHTML=detail(it); $("#detailView").hidden=false; $("#listView").hidden=true;
       document.title=it.name+" - Torchcrawl Rules"; window.scrollTo(0,0);
     } else {
-      $("#detailView").hidden=true; $("#listView").hidden=false; document.title="Shopping and Services - Torchcrawl Rules";
+      $("#detailView").hidden=true; $("#listView").hidden=false; document.title="Gear - Torchcrawl Rules";
     }
   }
 
