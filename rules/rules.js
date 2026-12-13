@@ -3,7 +3,7 @@
   var R=null, gear=[], P={}, readable=[], bm={}, heads={}, units=[], spells=[], qr=null, chapters=[];
   var PLANNED={"Shopping":1,"Services":1,"Retainers":1,"Common Herbs":1};
   var qNow="";
-  var GEAR_CH="gear", gearIdx={};
+  var gearIdx={};
   function ph(pg,el,q){return "#/"+pg.id+(el?"/"+el:"")+(q?"?q="+encodeURIComponent(q):"");}
 
   function isStub(pg){return !pg.blocks.length;}
@@ -93,7 +93,7 @@
       if(b.h){
         var lv=b.h<=3?2:3;
         h+='<h'+lv+' class="sec" id="'+esc(b.id)+'"><a class="hl" href="'+esc(ph(pg,b.id))+'" title="Link to this heading">'+esc(b.s)+'</a></h'+lv+'>';
-        var kx=pg.chapter_id===GEAR_CH&&gearIdx[pg.id]&&gearIdx[pg.id][b.s.toLowerCase().trim()];
+        var kx=gearIdx[pg.id]&&gearIdx[pg.id][b.s.toLowerCase().trim()];
         if(kx) h=h.replace(/<\/h(\d)>$/,' <a class="nm" href="../shopping/#'+esc(kx)+'">(gear entry)</a></h$1>');
       } else if(b.p){
         if(b.k==="sheet"){sheet+="<div>"+inl(b.p,terms)+"</div>";return;}
@@ -165,7 +165,7 @@
     var n=r.pages.length+r.spells.length+r.qr.length+r.gear.length;
     if(!n) return h+'<p class="note">Nothing found. Try fewer or different words.</p>';
     if(r.pages.length){
-      h+='<h2 class="rh">Rules</h2>';
+      h+='<h2 class="rh">Complete Rules</h2>';
       r.pages.slice(0,25).forEach(function(p){
         var pg=P[p.pg];
         var hits=p.hits.slice().sort(function(a,b){return b.w-a.w;});
@@ -207,7 +207,7 @@
         var cls=pg.id===cur?' class="cur"':"";
         if(pg.ext) h+='<li><a'+cls+' href="'+esc(pg.ext)+'">'+esc(pg.title)+' <span class="ext">↗</span></a></li>';
         else if(isStub(pg)) h+='<li><span class="soon">'+esc(pg.title)+" <small>soon</small></span></li>";
-        else h+='<li><a'+cls+' href="'+esc(ph(pg))+'">'+esc(pg.title)+"</a></li>";
+        else h+='<li'+(pg.group&&pg.group!==pg.title?' class="sub2"':"")+'><a'+cls+' href="'+esc(ph(pg))+'">'+esc(pg.title)+"</a></li>";
       });
       h+="</ul></details>";
     });
@@ -216,7 +216,7 @@
 
   // ---------- views ----------
   function home(){
-    var h='<h1>Torchcrawl Rules</h1><p class="lead">The Beta 1.75 rules, searchable. Use the box above, or pick a chapter. To look up a single item, use the <a href="../shopping/">gear search</a>.</p><div class="cards">';
+    var h='<h1>Complete Rules</h1><p class="lead">The complete Beta 1.75 rules, searchable. Use the box above, or pick a chapter. To look up a single item, use the <a href="../shopping/">gear search</a>.</p><div class="cards">';
     chapters.forEach(function(c){
       var first=c.pages.filter(function(p){return !isStub(p);})[0];
       if(!first) return;
@@ -226,13 +226,13 @@
   }
   function pageView(pg,q){
     var terms=termsOf(q), i=readable.indexOf(pg);
-    var h='<div class="crumb">'+esc(pg.chapter)+"</div><h1>"+esc(pg.title)+"</h1>";
+    var h='<div class="crumb">'+esc(pg.chapter)+(pg.group&&pg.group!==pg.title?" \u203A "+esc(pg.group):"")+"</div><h1>"+esc(pg.title)+"</h1>";
     if(isStub(pg)){
       if(pg.ext) h+='<p>This part of the rules has its own section: <a href="'+esc(pg.ext)+'">open it</a>.</p>';
       else h+='<p class="note">This section will be published separately; it is not part of the online reader yet.</p>';
       return h;
     }
-    if(pg.chapter_id===GEAR_CH) h+='<p class="note">Item names link to the <a href="../shopping/">gear search</a>, where you can look up any item.</p>';
+    if(gearIdx[pg.id]) h+='<p class="note">Item names link to the <a href="../shopping/">gear search</a>, where you can look up any item.</p>';
     h+=pageHtml(pg,terms);
     h+='<nav class="pn">';
     h+=i>0?'<a href="'+esc(ph(readable[i-1]))+'">← '+esc(readable[i-1].title)+"</a>":"<span></span>";
@@ -248,7 +248,7 @@
       qNow=decodeURIComponent(parts.slice(1).join("/")); $("q").value=qNow;
       main.innerHTML=searchHtml(qNow); sidebar(""); document.title="Search - Torchcrawl Rules"; window.scrollTo(0,0); return;
     }
-    if(!parts.length){ main.innerHTML=home(); sidebar(""); document.title="Rules - Torchcrawl"; window.scrollTo(0,0); return; }
+    if(!parts.length){ main.innerHTML=home(); sidebar(""); document.title="Complete Rules - Torchcrawl"; window.scrollTo(0,0); return; }
     var pg=P[parts[0]];
     if(!pg){ main.innerHTML='<h1>Not found</h1><p><a href="#/">Back to contents</a></p>'; sidebar(""); return; }
     main.innerHTML=pageView(pg,q); sidebar(pg.id); document.title=pg.title+" - Torchcrawl Rules";

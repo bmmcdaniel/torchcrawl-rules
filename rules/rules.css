@@ -62,3 +62,5 @@ img.fig{max-width:100%;height:auto}
 input.tf{max-width:320px;margin:4px 0 2px;min-height:38px;font-size:15px}
 a.nm{color:var(--text)}
 a.nm:hover{color:var(--accent)}
+
+#toc li.sub2{padding-left:14px}
