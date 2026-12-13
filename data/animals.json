@@ -1,0 +1,2407 @@
+{
+ "meta": {
+  "source": "Torchcrawl Bestiary and Treasury Beta 175",
+  "count": 30
+ },
+ "items": [
+  {
+   "id": "falcon",
+   "name": "Falcon",
+   "cat": "Birds and Fowl",
+   "group": "Falcon",
+   "level": "0",
+   "type": "Animal (Wild/Domestic)",
+   "abilities": {
+    "Str": [
+     2,
+     "-4"
+    ],
+    "Dex": [
+     16,
+     "+3"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     12,
+     "+1"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "13"
+    ],
+    [
+     "Hit Points",
+     "2"
+    ],
+    [
+     "Will Points",
+     "3"
+    ],
+    [
+     "Move",
+     "Fly 70 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Diving Charge",
+     "text": "When the falcon dives in a charge, it does not grant advantage to attackers and its beak attack does 1d4 slashing damage; if the attack hits, the falcon automatically begins grappling any creature its size or smaller."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Beak Attack",
+     "text": "+3; 1 slashing damage."
+    }
+   ],
+   "disposition": "Hunting.",
+   "tactics": "Uses its diving charge to kill small game.",
+   "aka": "Gyrfalcon, Kestrel",
+   "size": "Tiny (1.5 ft. long; 3.5 ft. wingspan; 4 lbs.)",
+   "senses": "Keen Vision",
+   "skills": "",
+   "encounter": [
+    [
+     "Description",
+     "3.5-foot wingspan raptor; Brown and white coloration. Shriek call."
+    ],
+    [
+     "Signs",
+     "Small birds scatter; white droppings; cleanly severed prey."
+    ],
+    [
+     "Habitat",
+     "Meadows, Rolling Hills, Light Forest, Craggy Hills."
+    ],
+    [
+     "Daily Activity",
+     "Dawn (65%), Morning (100%), Afternoon (100%), Dusk (65%), Early Night (0%), Late Night (0%)."
+    ],
+    [
+     "Season",
+     "Spring (100%), Summer (100%), Autumn (100%), Winter (70%)."
+    ],
+    [
+     "No. Wandering",
+     "1"
+    ],
+    [
+     "No. Lair",
+     "1-2 (nest). Falcons build simple nests in high trees and cliffs."
+    ],
+    [
+     "Lair Treasure",
+     "Nest has 1d3+1 falcon eggs."
+    ],
+    [
+     "Body",
+     "Falcons can be captured and domesticated. Falcon feathers are prized for making arrows."
+    ]
+   ],
+   "samples": [
+    "A falcon is circling overhead, looking for prey.",
+    "A noble party is out hunting with falcons."
+   ],
+   "notes": [],
+   "gear_id": "falcon",
+   "cost": "750 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "griffon",
+   "name": "Griffon",
+   "cat": "Horses and Mounts",
+   "group": "Griffon",
+   "level": "4",
+   "type": "Animal (Wild)",
+   "abilities": {
+    "Str": [
+     16,
+     "+3"
+    ],
+    "Dex": [
+     16,
+     "+3"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     12,
+     "+1"
+    ],
+    "Luck": [
+     12,
+     "+1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "14"
+    ],
+    [
+     "Hit Points",
+     "30"
+    ],
+    [
+     "Will Points",
+     "20"
+    ],
+    [
+     "Move",
+     "30 feet; Fly 45 feet (Clumsy)"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Diving Charge",
+     "text": "When the griffon dives in a charge, it does not grant advantage to attackers and its talon attack does 1d10 slashing damage; if the attack hits, the griffon automatically begins grappling any creature its size or smaller."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multi-attack",
+     "text": "May make a beak attack and two talon attacks."
+    },
+    {
+     "name": "Beak Attack",
+     "text": "+5; 1d8 piercing damage."
+    },
+    {
+     "name": "Talon Attack",
+     "text": "+5; 1d6 slashing damage."
+    }
+   ],
+   "disposition": "Hunting; Hungry for horseflesh.",
+   "tactics": "Will use its diving charge. Prefers to eat horseflesh, so will attack horses first.",
+   "aka": "",
+   "size": "Large (7 ft. long; 4 ft. at shoulder; 16 ft. wingspan; 450 lbs.)",
+   "senses": "Keen Vision",
+   "skills": "",
+   "encounter": [
+    [
+     "Description",
+     "7 feet long; Foreparts of an eagle, rearparts of a lion. Screams like an eagle."
+    ],
+    [
+     "Signs",
+     "Tracks, unusual mix of raptor-like forepaws and cat-like rearpaws five-pads (4-1 pattern), no claws, weight biased to front, ending unexpectedly with deep impressions as it takes flight; Bones and remains of partially eaten prey at foot of cliffs; Visible eyries in the distance; \"Whitewash\" excrement below trees and cliffs smelling of urea and ammonia."
+    ],
+    [
+     "Habitat",
+     "Rolling Hills, Craggy Hills, Mountains. Eyries built in high cliffs and peaks."
+    ],
+    [
+     "Daily Activity",
+     "Dawn (80%), Morning (100%), Afternoon (100%), Dusk (100%), Early Night (20%), Late Night (0%)."
+    ],
+    [
+     "Season",
+     "Spring (100%), Summer (100%), Autumn (100%), Winter (80%)."
+    ],
+    [
+     "No. Wandering",
+     "1, 3-6"
+    ],
+    [
+     "No. Lair",
+     "3-12 (eyrie). Griffon eyries are built in high cliffs and peaks. Eyries are massive, 15 feet plus across and constructed of large timbers, so easily visible from afar."
+    ],
+    [
+     "Lair Treasure",
+     "Each nest has 1d3+1 griffon eggs."
+    ],
+    [
+     "Body",
+     "Feathers are decorative in many warrior cultures. Adult griffons cannot be tamed, but hatchlings may."
+    ]
+   ],
+   "samples": [
+    "A flight of griffons passes overhead. If they see horseflesh, they will dive and attack.",
+    "A griffon wearing a saddle is rubbing against a tree, trying to remove the saddle. What happened to the rider? Maybe it was killed, maybe the griffon pushed it off.",
+    "A griffon perches alone on a cliff, surveying its territory. It will not immediately attack. But if it sees horses, it will scream to attract other griffons.",
+    "A griffon is carrying a pony back to its nest to feed its young.",
+    "A flight of griffons is playfully diving against ibex goats, chasing them around cliffs.",
+    "A single griffon with a wounded wing must walk back to its nest.",
+    "Griffons screech, trying to panic horses to flee and separate from the adventuring company. If they fail (i.e., the company manages to control the horses), they will not attack.",
+    "A griffon carries off a sheep from a flock. A shepherd is ineffectually shooting a sling at it.",
+    "A pair of griffons fly overhead, in an intricate courtship dance.",
+    "An unusual golden-colored griffon is perched atop a peak, surveying the adventuring company.",
+    "A griffon mother is leading her four small young; the young griffons fly clumsily.",
+    "Griselda the witch rides a griffon through the dusk sky.",
+    "A master hunter (Wesley) approaches the adventuring company. There is a griffon nest atop a sheer cliff. If the adventuring company can keep the griffons away from him, he will split all griffon eggs he finds with the company.",
+    "A griffon is sharpening its claws on a birch tree, while another griffon watches.",
+    "A surprised griffon bursts from the undergrowth ahead, taking flight. Once it is flying, the griffon watches the company warily, but will not attack and will flee if attacked.",
+    "An injured griffon limps into camp, unable to fly."
+   ],
+   "notes": []
+  },
+  {
+   "id": "hippogriff",
+   "name": "Hippogriff",
+   "cat": "Horses and Mounts",
+   "group": "Hippogriff",
+   "level": "4",
+   "type": "Animal (Domestic/Wild)",
+   "abilities": {
+    "Str": [
+     14,
+     "+2"
+    ],
+    "Dex": [
+     12,
+     "+1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     12,
+     "+1"
+    ],
+    "Luck": [
+     12,
+     "+1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "12"
+    ],
+    [
+     "Hit Points",
+     "28"
+    ],
+    [
+     "Will Points",
+     "20"
+    ],
+    [
+     "Move",
+     "40 feet; Fly 50 feet (Clumsy)"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Diving Charge",
+     "text": "When the hippogriff dives in a charge, it does not grant advantage to attackers, it may make a free hoof attack and its hoof attack does 1d10 bludgeoning damage."
+    },
+    {
+     "name": "Encumbrance Limit (Including Rider)",
+     "text": "45 slots | Max: 90 slots."
+    },
+    {
+     "name": "Easily Spooked",
+     "text": "Unless trained for war, a hippogriff must make a morale check when it takes a wound."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multi-attack",
+     "text": "May make a beak attack and one hoof attack."
+    },
+    {
+     "name": "Beak Attack",
+     "text": "+5; 1d8 piercing damage."
+    },
+    {
+     "name": "Hoof Attack",
+     "text": "+5; 1d8 bludgeoning damage."
+    }
+   ],
+   "disposition": "Skittish.",
+   "tactics": "",
+   "aka": "",
+   "size": "Large (7.5 ft. long; 4.5 ft. at shoulder; 20 ft. wingspan; 650 lbs.)",
+   "senses": "Keen Vision",
+   "skills": "",
+   "encounter": [
+    [
+     "Description",
+     "7.5 feet long; Foreparts of an eagle, rearparts of a horse. Whistling whinney."
+    ],
+    [
+     "Signs",
+     "Tracks unusual, mixed raptor talon and horse-hoof prints, ending abruptly where it took flight; Whitewash droppings streaked down cliff faces; Large feathers; Trampled alpine meadow grasses."
+    ],
+    [
+     "Habitat",
+     "Meadows, Rolling Hills, Craggy Hills."
+    ],
+    [
+     "Daily Activity",
+     "Dawn (65%), Morning (100%), Afternoon (100%), Dusk (65%), Early Night (0%), Late Night (0%)."
+    ],
+    [
+     "Season",
+     "Spring (100%), Summer (100%), Autumn (100%), Winter (80%)."
+    ],
+    [
+     "No. Wandering",
+     "6-9"
+    ],
+    [
+     "No. Lair",
+     "5-16 (eyrie). Hippogriff eyries are built in high cliffs and peaks."
+    ],
+    [
+     "Lair Treasure",
+     "Each nest has 1d3+1 hippogriff eggs. Hippogriffs do not nest, but rest in alpine valleys."
+    ],
+    [
+     "Body",
+     "Feathers are decorative in many warrior cultures. Unlike griffons, adult hippogriffs may be tamed, and are valuable mounts."
+    ]
+   ],
+   "samples": [
+    "Hippogriffs are diving for fish in a secluded lake.",
+    "A hippogriff attacks a shepherd's defenseless flock of sheep.",
+    "In the morning, hippogriffs ride thermals up the side of a mountain.",
+    "A trio of hippogriffs flee from giant bluebottle flies.",
+    "High overhead, a huge herd of hippogriffs flies by in a \"V\" formation.",
+    "Hippogriffs graze in a field of mountain flowers.",
+    "A hippogriff stallion mounts a mare in mid-flight."
+   ],
+   "notes": [],
+   "gear_id": "hippogriff",
+   "cost": "??",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "flying-horse",
+   "name": "Flying Horse",
+   "cat": "Horses and Mounts",
+   "group": "Horse, Flying",
+   "level": "3",
+   "type": "Animal (Domestic/Wild)",
+   "abilities": {
+    "Str": [
+     16,
+     "+3"
+    ],
+    "Dex": [
+     12,
+     "+1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     16,
+     "+3"
+    ],
+    "Luck": [
+     14,
+     "+2"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "10"
+    ],
+    [
+     "Hit Points",
+     "18"
+    ],
+    [
+     "Will Points",
+     "16"
+    ],
+    [
+     "Move",
+     "45 feet; Fly 50 feet (Clumsy)"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Encumbrance Limit (Including Rider)",
+     "text": "35 slots | Max: 70 slots."
+    },
+    {
+     "name": "Spooked",
+     "text": "Unless trained for war, a horse must make a morale check when it takes a wound."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves Attack",
+     "text": "+3; 1d8 bludgeoning damage."
+    }
+   ],
+   "disposition": "Skittish.",
+   "tactics": "As prey animals, wild horses will flee from danger, fighting only if cornered or against smaller opponents, such as snakes. Wild horses may be approached gently, especially if offered fruits or vegetables.",
+   "aka": "Pegasus",
+   "size": "Large (7.5 ft. long; 4.5 ft. at shoulder; 18 ft. wingspan; 900 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [
+    [
+     "Description",
+     "Winged horses; White or light tan in color; White or tan wings. Whinnying."
+    ],
+    [
+     "Signs",
+     "Hoof prints crossing soft ground that end abruptly mid-field; Large white wing feathers in meadow grasses; Horse droppings; Smooth salt licks; High-pitched whinnying from high above."
+    ],
+    [
+     "Habitat",
+     "Meadows, Rolling Hills. Flying horses prefer habitats with plenty of grasses."
+    ],
+    [
+     "Daily Activity",
+     "Dawn (100%), Morning (80%), Afternoon (80%), Dusk (100%), Early Night (20%), Late Night (20%)."
+    ],
+    [
+     "Season",
+     "Spring (100%), Summer (100%), Autumn (100%), Winter (80%)."
+    ],
+    [
+     "No. Wandering",
+     "3-12"
+    ],
+    [
+     "No. Lair",
+     "n/a"
+    ],
+    [
+     "Lair Treasure",
+     "n/a"
+    ],
+    [
+     "Body",
+     "Hides; Feathers; Meat. Horse hides can be made into useful leather. Horse meat makes good feasting; it typically gives a speed bonus."
+    ]
+   ],
+   "samples": [
+    "Flying horses roll in a field of colorful flowers.",
+    "A herd of flying horses darts in and out of low clouds, trailing mist.",
+    "While a herd grazes below, a stallion is perched atop a ruined stone tower, scanning for predators.",
+    "Horses gather at a natural salt lick where harsh weather has opened a mineral vein.",
+    "Flying horses harass a displacer cat by making bluff dives.",
+    "A rare flying horse with golden wings performs an aerial ballet to impress the remainder of the herd.",
+    "Sheltering from a thunderstorm under trees. The flying horses are nervous from the thunder and because they are effectively grounded.",
+    "A flying horse is tangled in a net – it escaped a trapper, but is now unable to fly. It is suspicious of humans, but with effort may befriend a company member that can release it."
+   ],
+   "notes": [
+    "A flying horse may be domesticated by an experienced horseman, but it will always refuse a saddle and bridle."
+   ],
+   "gear_id": "horse-flying",
+   "cost": "??",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "wild-horse",
+   "name": "Wild Horse",
+   "cat": "Horses and Mounts",
+   "group": "Horse, Wild",
+   "level": "2",
+   "type": "Animal (Wild)",
+   "abilities": {
+    "Str": [
+     16,
+     "+3"
+    ],
+    "Dex": [
+     12,
+     "+1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     12,
+     "+1"
+    ],
+    "Luck": [
+     12,
+     "+1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "10"
+    ],
+    [
+     "Hit Points",
+     "15"
+    ],
+    [
+     "Will Points",
+     "16"
+    ],
+    [
+     "Move",
+     "40 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Encumbrance Limit (Including Rider)",
+     "text": "45 slots | Max: 90 slots."
+    },
+    {
+     "name": "Spooked",
+     "text": "Unless trained for war, a horse must make a morale check when it takes a wound."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves Attack",
+     "text": "+3; 1d4 bludgeoning damage."
+    }
+   ],
+   "disposition": "Skittish.",
+   "tactics": "As prey animals, wild horses will flee from danger, fighting only if cornered or against smaller opponents, such as snakes. Wild horses may be approached gently, especially if offered fruits or vegetables.",
+   "aka": "",
+   "size": "Large (8 ft. long; 5 ft. at shoulder; 1,000 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [
+    [
+     "Description",
+     "Horses, typically tan or light brown with untrimmed manes and tails. Whinnying."
+    ],
+    [
+     "Signs",
+     "Horse prints, in large numbers; Cropped grass at grazing grounds; Churned earth where stallions have fought; Salt lick worn smooth; Distant rumble of hooves."
+    ],
+    [
+     "Habitat",
+     "Meadows, Rolling Hills. Prefers grassy plains."
+    ],
+    [
+     "Daily Activity",
+     "Dawn (100%), Morning (65%), Afternoon (50%), Dusk (85%), Early Night (35%), Late Night (0%)."
+    ],
+    [
+     "Season",
+     "Spring (100%), Summer (100%), Autumn (100%), Winter (80%)."
+    ],
+    [
+     "No. Wandering",
+     "3-12"
+    ],
+    [
+     "No. Lair",
+     "n/a"
+    ],
+    [
+     "Lair Treasure",
+     "n/a"
+    ],
+    [
+     "Body",
+     "Horse hides can be made into useful leather. Horse meat makes good feasting; it typically gives a speed bonus."
+    ]
+   ],
+   "samples": [
+    "A herd of wild horses runs alongside a river.",
+    "A herd of wild horses is grazing in the tall grass.",
+    "Among the horses, one has a frayed wild halter.",
+    "Horses gather at a natural salt lick where harsh weather has opened a mineral vein.",
+    "Two stallions are fighting for dominance in an awesome display.",
+    "Horses are spooked by the shadow of a griffon. They are very nervous and immediately flee.",
+    "At night, a herd of wild horses stampedes through the campsite."
+   ],
+   "notes": [
+    "Wild horses may be domesticated by experienced horsemen."
+   ]
+  },
+  {
+   "id": "messenger-pigeon",
+   "name": "Messenger Pigeon",
+   "cat": "Birds and Fowl",
+   "group": "Bird, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     1,
+     "-5"
+    ],
+    "Dex": [
+     16,
+     "+3"
+    ],
+    "Int": [
+     1,
+     "-5"
+    ],
+    "Hrt": [
+     2,
+     "-4"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "17"
+    ],
+    [
+     "Hit Points",
+     "1"
+    ],
+    [
+     "Will Points",
+     "1"
+    ],
+    [
+     "Move",
+     "5 feet; Fly 40 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Homing",
+     "text": "Messenger pigeons will return to their home \"nest\", and can be used to carry small paper messages."
+    }
+   ],
+   "actions": [],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Tiny (1 ft. long; 12 oz.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "pigeon-messenger",
+   "cost": "100 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "songbird",
+   "name": "Songbird",
+   "cat": "Birds and Fowl",
+   "group": "Bird, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     1,
+     "-5"
+    ],
+    "Dex": [
+     16,
+     "+3"
+    ],
+    "Int": [
+     1,
+     "-5"
+    ],
+    "Hrt": [
+     2,
+     "-4"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "18"
+    ],
+    [
+     "Hit Points",
+     "1"
+    ],
+    [
+     "Will Points",
+     "1"
+    ],
+    [
+     "Move",
+     "5 feet; Fly 40 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Singing",
+     "text": "Songbirds are selectively bred for their beautiful songs."
+    }
+   ],
+   "actions": [],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Tiny (6 in. long; 3 oz.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": []
+  },
+  {
+   "id": "domestic-cat",
+   "name": "Domestic Cat",
+   "cat": "Cats",
+   "group": "Cat, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     1,
+     "-5"
+    ],
+    "Dex": [
+     16,
+     "+3"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     6,
+     "-2"
+    ],
+    "Luck": [
+     17,
+     "+3"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "14"
+    ],
+    [
+     "Hit Points",
+     "1"
+    ],
+    [
+     "Will Points",
+     "1"
+    ],
+    [
+     "Move",
+     "35 feet; Climb (Trees) 35 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Ambush",
+     "text": "If attacking from hiding, the cat has advantage, and doubles damage on its first attack."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Claw Attack",
+     "text": "+1; 1 slashing damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Tiny (1.5 ft. long; 10 lbs.)",
+   "senses": "Keen Vision; Keen Hearing; Lowlight Vision",
+   "skills": "Hide in Underbrush, Quiet Movement",
+   "encounter": [],
+   "samples": [],
+   "notes": [
+    "Cat Spark Table",
+    "1. The cat is a wizard's familiar."
+   ],
+   "gear_id": "cat",
+   "cost": "30 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "bull-ox",
+   "name": "Bull/Ox",
+   "cat": "Cattle",
+   "group": "Cattle, Domestic",
+   "level": "2",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     18,
+     "+4"
+    ],
+    "Dex": [
+     10,
+     "+0"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     14,
+     "+2"
+    ],
+    "Luck": [
+     8,
+     "-1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "12"
+    ],
+    [
+     "Hit Points",
+     "25"
+    ],
+    [
+     "Will Points",
+     "10"
+    ],
+    [
+     "Move",
+     "30 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Trampling Charge",
+     "text": "When the bull takes the charge action, it does not grant advantage to attackers, and the target of the charge, if smaller than the bull, must make a Strength saving check with DC equal to the attack check. If it fails, the target is knocked prone and the bull can make a free stomp attack against it."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multi-attack",
+     "text": "May make a gore attack and a stomp attack against a prone target."
+    },
+    {
+     "name": "Gore Attack",
+     "text": "+5; 1d10 bludgeoning damage."
+    },
+    {
+     "name": "Stomp Attack",
+     "text": "+5; target must be prone; 1d6 bludgeoning damage."
+    }
+   ],
+   "disposition": "Bulls tends to be aggressive when upset. Oxen are more pacific.",
+   "tactics": "",
+   "aka": "",
+   "size": "Medium (5.5 ft. long; 850 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [
+    "These represent medieval cattle, which are substantially smaller than modern cattle. For more robust animals, see Aurochs."
+   ],
+   "gear_id": "ox",
+   "cost": "300 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "cow",
+   "name": "Cow",
+   "cat": "Cattle",
+   "group": "Cattle, Domestic",
+   "level": "1",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     14,
+     "+2"
+    ],
+    "Dex": [
+     10,
+     "+0"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     10,
+     "+0"
+    ],
+    "Luck": [
+     8,
+     "-1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "11"
+    ],
+    [
+     "Hit Points",
+     "12"
+    ],
+    [
+     "Will Points",
+     "6"
+    ],
+    [
+     "Move",
+     "30 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Multi-attack",
+     "text": "May make a gore attack and a stomp attack against a prone target."
+    },
+    {
+     "name": "Gore Attack",
+     "text": "+2; 1d6 bludgeoning damage."
+    },
+    {
+     "name": "Stomp Attack",
+     "text": "+2; target must be prone; 1d4 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Medium (5 ft. long; 550 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [
+    "These represent medieval cattle, which are substantially smaller than modern cattle. For more robust animals, see Aurochs."
+   ]
+  },
+  {
+   "id": "dog-chase",
+   "name": "Dog, Chase",
+   "cat": "Dogs",
+   "group": "Dog, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     6,
+     "-2"
+    ],
+    "Dex": [
+     14,
+     "+2"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     8,
+     "-1"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "13"
+    ],
+    [
+     "Hit Points",
+     "3"
+    ],
+    [
+     "Will Points",
+     "2"
+    ],
+    [
+     "Move",
+     "55 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Bite Attack",
+     "text": "+0; 1d2 slashing damage."
+    }
+   ],
+   "disposition": "Tends to be skittish.",
+   "tactics": "",
+   "aka": "",
+   "size": "Small (2.5 ft. long; 65 lbs.)",
+   "senses": "Keen Smell",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "dog-chase",
+   "cost": "150 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "dog-herding",
+   "name": "Dog, Herding",
+   "cat": "Dogs",
+   "group": "Dog, Domestic",
+   "level": "0.5",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     10,
+     "+0"
+    ],
+    "Dex": [
+     11,
+     "+0"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     14,
+     "+2"
+    ],
+    "Luck": [
+     12,
+     "+1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "13"
+    ],
+    [
+     "Hit Points",
+     "6"
+    ],
+    [
+     "Will Points",
+     "6"
+    ],
+    [
+     "Move",
+     "40 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Bite Attack",
+     "text": "+2; 1d3 slashing damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Small (2 ft. long; 45 lbs.)",
+   "senses": "Keen Hearing; Keen Smell",
+   "skills": "Herding",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "dog-herding",
+   "cost": "100 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "dog-hunting",
+   "name": "Dog, Hunting",
+   "cat": "Dogs",
+   "group": "Dog, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     7,
+     "-2"
+    ],
+    "Dex": [
+     12,
+     "+1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     12,
+     "+1"
+    ],
+    "Luck": [
+     12,
+     "+1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "12"
+    ],
+    [
+     "Hit Points",
+     "3"
+    ],
+    [
+     "Will Points",
+     "2"
+    ],
+    [
+     "Move",
+     "35 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Bite Attack",
+     "text": "+2; 1d3 slashing damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Small (2.5 ft. long; 70 lbs.)",
+   "senses": "Very Keen Smell",
+   "skills": "Tracking",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "dog-hunting",
+   "cost": "150 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "dog-mastiff",
+   "name": "Dog, Mastiff",
+   "cat": "Dogs",
+   "group": "Dog, Domestic",
+   "level": "1",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     14,
+     "+2"
+    ],
+    "Dex": [
+     10,
+     "+0"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     16,
+     "+3"
+    ],
+    "Luck": [
+     14,
+     "+2"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "13"
+    ],
+    [
+     "Hit Points",
+     "10"
+    ],
+    [
+     "Will Points",
+     "8"
+    ],
+    [
+     "Move",
+     "25 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Bite Attack",
+     "text": "+4; 1d6 slashing damage, and if the target is the same size as the dog or smaller, it must succeed on a DC 12 Strength saving check or be dragged prone."
+    }
+   ],
+   "disposition": "Eager to fight against predators, especially wolves.",
+   "tactics": "",
+   "aka": "",
+   "size": "Medium (5 ft. long; 190 lbs.)",
+   "senses": "Keen Smell",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "dog-mastiff",
+   "cost": "250 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "dog-terrier",
+   "name": "Dog, Terrier",
+   "cat": "Dogs",
+   "group": "Dog, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     3,
+     "-4"
+    ],
+    "Dex": [
+     13,
+     "+1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     14,
+     "+2"
+    ],
+    "Luck": [
+     12,
+     "+1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "13"
+    ],
+    [
+     "Hit Points",
+     "2"
+    ],
+    [
+     "Will Points",
+     "2"
+    ],
+    [
+     "Move",
+     "30 feet"
+    ]
+   ],
+   "special": [
+    {
+     "text": "Terriers are willing to go into underground spaces"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite Attack",
+     "text": "+1; 1d2 slashing damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Tiny (1.5 ft. long; 20 lbs.)",
+   "senses": "Keen Smell",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "dog-terrier",
+   "cost": "50 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "donkey",
+   "name": "Donkey",
+   "cat": "Donkeys and Mules",
+   "group": "Donkey/Mule, Domestic",
+   "level": "0.5",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     13,
+     "+1"
+    ],
+    "Dex": [
+     10,
+     "+0"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     12,
+     "+1"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "9"
+    ],
+    [
+     "Hit Points",
+     "5"
+    ],
+    [
+     "Will Points",
+     "5"
+    ],
+    [
+     "Move",
+     "25 feet; Sure-footed"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Encumbrance Limit",
+     "text": "30 slots | Max: 60 slots."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves Attack",
+     "text": "+0; 1d3 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Medium (4 ft. long; 4 ft. at shoulder; 500 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "donkey",
+   "cost": "250 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "mule",
+   "name": "Mule",
+   "cat": "Donkeys and Mules",
+   "group": "Donkey/Mule, Domestic",
+   "level": "0.5",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     15,
+     "+2"
+    ],
+    "Dex": [
+     10,
+     "+0"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     14,
+     "+2"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "9"
+    ],
+    [
+     "Hit Points",
+     "5"
+    ],
+    [
+     "Will Points",
+     "5"
+    ],
+    [
+     "Move",
+     "30 feet; Sure-footed"
+    ]
+   ],
+   "special": [
+    {
+     "text": "Mules can be led into underground spaces."
+    },
+    {
+     "name": "Encumbrance Limit",
+     "text": "50 slots | Max: 100 slots."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves Attack",
+     "text": "+1; 1d4 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Medium (5 ft. long; 4.5 ft. at shoulder; 900 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "mule",
+   "cost": "200 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "chicken",
+   "name": "Chicken",
+   "cat": "Birds and Fowl",
+   "group": "Fowl, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     1,
+     "-5"
+    ],
+    "Dex": [
+     10,
+     "+0"
+    ],
+    "Int": [
+     1,
+     "-5"
+    ],
+    "Hrt": [
+     2,
+     "-4"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "10"
+    ],
+    [
+     "Hit Points",
+     "1"
+    ],
+    [
+     "Will Points",
+     "1"
+    ],
+    [
+     "Move",
+     "15 feet; Flying Jump 10 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Beak Attack",
+     "text": "+0; 0 piercing damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Tiny (1.25 ft. long; 2 ft. wingspan; 4 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": []
+  },
+  {
+   "id": "duck",
+   "name": "Duck",
+   "cat": "Birds and Fowl",
+   "group": "Fowl, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     1,
+     "-5"
+    ],
+    "Dex": [
+     12,
+     "+1"
+    ],
+    "Int": [
+     1,
+     "-5"
+    ],
+    "Hrt": [
+     4,
+     "-3"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "14"
+    ],
+    [
+     "Hit Points",
+     "1"
+    ],
+    [
+     "Will Points",
+     "1"
+    ],
+    [
+     "Move",
+     "5 feet; Swim 15 feet; Fly 30 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Beak Attack",
+     "text": "+0; 0 piercing damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Tiny (1.5 ft. long; 2.5 ft. wingspan; 6 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": []
+  },
+  {
+   "id": "goose",
+   "name": "Goose",
+   "cat": "Birds and Fowl",
+   "group": "Fowl, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     4,
+     "-3"
+    ],
+    "Dex": [
+     12,
+     "+1"
+    ],
+    "Int": [
+     1,
+     "-5"
+    ],
+    "Hrt": [
+     10,
+     "+0"
+    ],
+    "Luck": [
+     14,
+     "+2"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "12"
+    ],
+    [
+     "Hit Points",
+     "2"
+    ],
+    [
+     "Will Points",
+     "2"
+    ],
+    [
+     "Move",
+     "5 feet; Swim 15 feet; Fly 30 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Beak Attack",
+     "text": "+1; 1 piercing damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Small (3 ft. long; 5.5 ft. wingspan; 15 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": []
+  },
+  {
+   "id": "goose-giant",
+   "name": "Goose, Giant",
+   "cat": "Birds and Fowl",
+   "group": "Fowl, Domestic",
+   "level": "0.5",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     4,
+     "-3"
+    ],
+    "Dex": [
+     12,
+     "+1"
+    ],
+    "Int": [
+     1,
+     "-5"
+    ],
+    "Hrt": [
+     16,
+     "+3"
+    ],
+    "Luck": [
+     14,
+     "+2"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "12"
+    ],
+    [
+     "Hit Points",
+     "4"
+    ],
+    [
+     "Will Points",
+     "6"
+    ],
+    [
+     "Move",
+     "10 feet; Swim 20 feet; Fly 40 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Beak Attack",
+     "text": "+1; 1d4 piercing damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Medium (5 ft. long; 9 ft. wingspan; 70 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": []
+  },
+  {
+   "id": "domestic-goat",
+   "name": "Domestic Goat",
+   "cat": "Sheep and Goats",
+   "group": "Goat, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     7,
+     "-2"
+    ],
+    "Dex": [
+     12,
+     "+1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     10,
+     "+0"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "12"
+    ],
+    [
+     "Hit Points",
+     "2"
+    ],
+    [
+     "Will Points",
+     "4"
+    ],
+    [
+     "Move",
+     "20 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Guarded Charge",
+     "text": "When the goat takes the charge action, it does not grant advantage to attackers."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Head-butt Attack",
+     "text": "+1; 1d2 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Small (3.5 ft. long; 100 lbs.)",
+   "senses": "",
+   "skills": "Balance",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "goat",
+   "cost": "20 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "draft-horse",
+   "name": "Draft Horse",
+   "cat": "Horses and Mounts",
+   "group": "Horse, Domestic",
+   "level": "1",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     16,
+     "+3"
+    ],
+    "Dex": [
+     8,
+     "-1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     12,
+     "+1"
+    ],
+    "Luck": [
+     8,
+     "-1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "8"
+    ],
+    [
+     "Hit Points",
+     "12"
+    ],
+    [
+     "Will Points",
+     "16"
+    ],
+    [
+     "Move",
+     "30 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Encumbrance Limit (Including Rider)",
+     "text": "80 slots | Max: 160 slots."
+    },
+    {
+     "name": "Easily Spooked",
+     "text": "Unless trained for war, a horse must make a morale check when it takes a wound."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves Attack",
+     "text": "+1; 1d6 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Large (8.5 ft. long; 5 ft. at shoulder; 1,500 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [
+    "See notes on Mounted Combat in the Torchcrawl ruleset."
+   ],
+   "gear_id": "horse-draft",
+   "cost": "1,000 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "pony",
+   "name": "Pony",
+   "cat": "Horses and Mounts",
+   "group": "Horse, Domestic",
+   "level": "0.5",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     13,
+     "+1"
+    ],
+    "Dex": [
+     10,
+     "+0"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     7,
+     "-2"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "10"
+    ],
+    [
+     "Hit Points",
+     "6"
+    ],
+    [
+     "Will Points",
+     "3"
+    ],
+    [
+     "Move",
+     "30 feet"
+    ]
+   ],
+   "special": [
+    {
+     "text": "Despite its size, a pony can carry a Medium-sized rider, so long as it is not too big."
+    },
+    {
+     "name": "Encumbrance Limit (Including Rider)",
+     "text": "35 slots | Max: 70 slots."
+    },
+    {
+     "name": "Easily Spooked",
+     "text": "Unless trained for war, a pony must make a morale check when it takes a wound."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves Attack",
+     "text": "+0; 1d3 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Medium (5.5 ft. long; 4 ft. at shoulder; 500 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [
+    "See notes on Mounted Combat in the Torchcrawl ruleset."
+   ],
+   "gear_id": "pony",
+   "cost": "500 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "riding-horse-rouncy",
+   "name": "Riding Horse (Rouncy)",
+   "cat": "Horses and Mounts",
+   "group": "Horse, Domestic",
+   "level": "1",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     14,
+     "+2"
+    ],
+    "Dex": [
+     12,
+     "+1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     7,
+     "-2"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "9"
+    ],
+    [
+     "Hit Points",
+     "9"
+    ],
+    [
+     "Will Points",
+     "6"
+    ],
+    [
+     "Move",
+     "40 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Encumbrance Limit (Including Rider)",
+     "text": "40 slots | Max: 80 slots."
+    },
+    {
+     "name": "Easily Spooked",
+     "text": "Unless trained for war, a horse must make a morale check when it takes a wound."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves Attack",
+     "text": "+1; 1d4 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Large (7 ft. long; 4.5 ft. at shoulder; 850 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [
+    "See notes on Mounted Combat in the Torchcrawl ruleset."
+   ],
+   "gear_id": "horse-riding",
+   "cost": "750 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "superior-horse-palfrey",
+   "name": "Superior Horse (Palfrey)",
+   "cat": "Horses and Mounts",
+   "group": "Horse, Domestic",
+   "level": "2",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     16,
+     "+3"
+    ],
+    "Dex": [
+     14,
+     "+2"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     12,
+     "+1"
+    ],
+    "Luck": [
+     12,
+     "+1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "10"
+    ],
+    [
+     "Hit Points",
+     "18"
+    ],
+    [
+     "Will Points",
+     "16"
+    ],
+    [
+     "Move",
+     "45 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Encumbrance Limit (Including Rider)",
+     "text": "60 slots | Max: 120 slots."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves Attack",
+     "text": "+3; 1d6 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Large (7.5 ft. long; 5 ft. at shoulder; 900 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [
+    "See notes on Mounted Combat in the Torchcrawl ruleset."
+   ],
+   "gear_id": "horse-superior",
+   "cost": "5,000 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "war-horse-destrier",
+   "name": "War Horse (Destrier)",
+   "cat": "Horses and Mounts",
+   "group": "Horse, Domestic",
+   "level": "3",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     16,
+     "+3"
+    ],
+    "Dex": [
+     10,
+     "+0"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     16,
+     "+3"
+    ],
+    "Luck": [
+     8,
+     "-1"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "11"
+    ],
+    [
+     "Hit Points",
+     "24"
+    ],
+    [
+     "Will Points",
+     "24"
+    ],
+    [
+     "Move",
+     "35 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Shocking Charge",
+     "text": "When the horse takes the charge action, it does not grant advantage to attackers and its hooves attack does 1d12 bludgeoning damage."
+    },
+    {
+     "name": "Encumbrance Limit (Including Rider)",
+     "text": "70 slots | Max: 140 slots."
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves Attack",
+     "text": "+4; 1d8 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Large (8 ft. long; 5 ft. at shoulder; 1,200 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [
+    "See notes on Mounted Combat in the Torchcrawl ruleset."
+   ],
+   "gear_id": "horse-war",
+   "cost": "3,000 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "pig",
+   "name": "Pig",
+   "cat": "Pigs",
+   "group": "Pig, Domestic",
+   "level": "1",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     12,
+     "+1"
+    ],
+    "Dex": [
+     8,
+     "-1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     10,
+     "+0"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "11"
+    ],
+    [
+     "Hit Points",
+     "8"
+    ],
+    [
+     "Will Points",
+     "6"
+    ],
+    [
+     "Move",
+     "25 feet"
+    ]
+   ],
+   "special": [
+    {
+     "name": "Truffler",
+     "text": "Domestic pigs can be trained to find truffles and hogcaps."
+    }
+   ],
+   "actions": [],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Small (3.5 ft. long; 125 lbs.)",
+   "senses": "Keen Smell",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "pig",
+   "cost": "40 sp",
+   "avail": "",
+   "slots": ""
+  },
+  {
+   "id": "piglet",
+   "name": "Piglet",
+   "cat": "Pigs",
+   "group": "Pig, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     3,
+     "-4"
+    ],
+    "Dex": [
+     10,
+     "+0"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     7,
+     "-2"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "12"
+    ],
+    [
+     "Hit Points",
+     "1"
+    ],
+    [
+     "Will Points",
+     "3"
+    ],
+    [
+     "Move",
+     "15 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Tiny (1 ft. long; 20 lbs.)",
+   "senses": "Keen Smell",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": []
+  },
+  {
+   "id": "domestic-sheep",
+   "name": "Domestic Sheep",
+   "cat": "Sheep and Goats",
+   "group": "Sheep, Domestic",
+   "level": "0",
+   "type": "Animal (Domestic)",
+   "abilities": {
+    "Str": [
+     8,
+     "-1"
+    ],
+    "Dex": [
+     8,
+     "-1"
+    ],
+    "Int": [
+     2,
+     "-4"
+    ],
+    "Hrt": [
+     8,
+     "-1"
+    ],
+    "Luck": [
+     10,
+     "+0"
+    ]
+   },
+   "stats": [
+    [
+     "AC",
+     "9"
+    ],
+    [
+     "Hit Points",
+     "2"
+    ],
+    [
+     "Will Points",
+     "2"
+    ],
+    [
+     "Move",
+     "25 feet"
+    ]
+   ],
+   "special": [],
+   "actions": [
+    {
+     "name": "Head-butt Attack",
+     "text": "+0; 1 bludgeoning damage."
+    }
+   ],
+   "disposition": "",
+   "tactics": "",
+   "aka": "",
+   "size": "Small (3.5 ft. long; 100 lbs.)",
+   "senses": "",
+   "skills": "",
+   "encounter": [],
+   "samples": [],
+   "notes": [],
+   "gear_id": "sheep",
+   "cost": "30 sp",
+   "avail": "",
+   "slots": ""
+  }
+ ]
+}

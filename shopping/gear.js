@@ -1,7 +1,7 @@
 (function(){
   var $=function(s){return document.querySelector(s);};
   var esc=TC.esc;
-  var items=[], byId={}, cats=[], state={q:"",cat:""};
+  var items=[], byId={}, cats=[], state={q:"",cat:""}, animalOf={};
 
   function nodesHtml(ns,terms){
     return (ns||[]).map(function(n){
@@ -113,6 +113,7 @@
     if(it.props){
       h+='<section class="sec"><h3>Properties</h3>'+it.props.map(function(p){return '<p><b>'+esc(p.name)+'.</b></p>'+blocksHtml(p.blocks);}).join("")+'</section>';
     }
+    if(animalOf[it.id]) h+='<p class="note"><a href="../animals/#'+esc(animalOf[it.id])+'">See statistics in Domestic Animals</a></p>';
     h+='<p class="note"><a href="../rules/#/'+esc(it.page)+'">See this section in the rules</a></p>';
     return h;
   }
@@ -126,7 +127,7 @@
     }
   }
 
-  fetch("../data/gear.json").then(function(r){return r.json();}).then(function(d){
+  fetch("../data/animals.json").then(function(r){return r.json();}).then(function(a){a.items.forEach(function(x){if(x.gear_id)animalOf[x.gear_id]=x.id;});}).catch(function(){}).then(function(){return fetch("../data/gear.json");}).then(function(r){return r.json();}).then(function(d){
     items=d.items;
     items.forEach(function(it){
       byId[it.id]=it;
