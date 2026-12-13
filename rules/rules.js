@@ -1,8 +1,11 @@
 (function(){
   var esc=TC.esc, $=function(id){return document.getElementById(id);};
-  var R=null, P={}, readable=[], bm={}, heads={}, units=[], spells=[], qr=null, chapters=[];
+  var R=null, gear=[], P={}, readable=[], bm={}, heads={}, units=[], spells=[], qr=null, chapters=[];
   var PLANNED={"Shopping":1,"Services":1,"Retainers":1,"Common Herbs":1};
   var qNow="";
+  var SCOPE=document.body.getAttribute("data-scope")||"rules", SS="shopping-and-services";
+  function secOf(pg){return pg.chapter_id===SS?"services":"rules";}
+  function ph(pg,el,q){return (secOf(pg)===SCOPE?"":"../"+secOf(pg)+"/")+"#/"+pg.id+(el?"/"+el:"")+(q?"?q="+encodeURIComponent(q):"");}
 
   function isStub(pg){return !pg.blocks.length;}
   function listed(pg){return pg.blocks.length||pg.ext||PLANNED[pg.title];}
@@ -27,7 +30,7 @@
         var label=n.s;
         if(n.pg){ label=r? (r.t.el&&heads[r.t.el]?heads[r.t.el]:r.pg.title):"section"; }
         if(!r) return esc(label||"");
-        var href=r.pg.ext? r.pg.ext : (isStub(r.pg)?null:"#/"+r.t.page+(r.t.el?"/"+r.t.el:""));
+        var href=r.pg.ext? r.pg.ext : (isStub(r.pg)?null:ph(r.pg,r.t.el));
         if(!href) return esc(label||"");
         return '<a class="xref" href="'+esc(href)+'">'+esc(label||r.pg.title)+'</a>';
       }
@@ -89,7 +92,7 @@
       if(b.k!=="sheet") flushSheet();
       if(b.h){
         var lv=b.h<=3?2:3;
-        h+='<h'+lv+' class="sec" id="'+esc(b.id)+'"><a class="hl" href="#/'+esc(pg.id)+'/'+esc(b.id)+'" title="Link to this heading">'+esc(b.s)+'</a></h'+lv+'>';
+        h+='<h'+lv+' class="sec" id="'+esc(b.id)+'"><a class="hl" href="'+esc(ph(pg,b.id))+'" title="Link to this heading">'+esc(b.s)+'</a></h'+lv+'>';
       } else if(b.p){
         if(b.k==="sheet"){sheet+="<div>"+inl(b.p,terms)+"</div>";return;}
         h+='<p id="'+id+'"'+(b.k==="block-normal"?' class="blk"':"")+">"+bmSpans(b)+inl(b.p,terms)+"</p>";
@@ -143,19 +146,21 @@
     // spells / quickref
     var sp=spells.filter(function(s){var t=(s.name+" "+(s.brief||"")).toLowerCase();return terms.every(function(x){return t.indexOf(x)>=0;});})
       .sort(function(a,b){var an=a.name.toLowerCase().indexOf(terms[0])>=0?0:1,bn=b.name.toLowerCase().indexOf(terms[0])>=0?0:1;return an-bn||a.name.localeCompare(b.name);}).slice(0,10);
+    var gr=gear.filter(function(g){var t=(g.name+" "+g.cat+" "+(g._t||"")).toLowerCase();return terms.every(function(x){return t.indexOf(x)>=0;});})
+      .sort(function(a,b){var an=a.name.toLowerCase().indexOf(terms[0])>=0?0:1,bn=b.name.toLowerCase().indexOf(terms[0])>=0?0:1;return an-bn||a.name.localeCompare(b.name);}).slice(0,12);
     var qg=[];
     if(qr) qr.sections.forEach(function(s){s.groups.forEach(function(g){
       var t=JSON.stringify(g).toLowerCase(); if(terms.every(function(x){return t.indexOf(x)>=0;})) qg.push(g.title);});});
-    return {terms:terms,pages:pages,spells:sp,qr:qg};
+    return {terms:terms,pages:pages,spells:sp,gear:gr,qr:qg};
   }
   function targetHref(pg,el,q){
-    return "#/"+pg+(el?"/"+el:"")+(q?"?q="+encodeURIComponent(q):"");
+    return ph(P[pg],el,q);
   }
   function searchHtml(q){
     var r=search(q);
     if(!r) return "";
     var h='<h1>Search</h1><p class="meta">Results for <b>'+esc(q)+"</b></p>";
-    var n=r.pages.length+r.spells.length+r.qr.length;
+    var n=r.pages.length+r.spells.length+r.qr.length+r.gear.length;
     if(!n) return h+'<p class="note">Nothing found. Try fewer or different words.</p>';
     if(r.pages.length){
       h+='<h2 class="rh">Rules</h2>';
@@ -178,6 +183,11 @@
       r.spells.forEach(function(s){h+='<div class="res"><a class="rt" href="../spells/#'+esc(s.slug)+'">'+hlText(s.name,r.terms)+'</a><span class="ch">'+esc(TC.cap(s.cls||""))+" rank "+esc(String(s.rank))+"</span></div>";});
       h+='<p class="note"><a href="../spells/">Open the full spell search</a></p>';
     }
+    if(r.gear.length){
+      h+='<h2 class="rh">Gear and Shopping</h2>';
+      r.gear.forEach(function(g){h+='<div class="res"><a class="rt" href="../shopping/#'+esc(g.id)+'">'+hlText(g.name,r.terms)+'</a><span class="ch">'+esc(g.cat)+(g.cost?" \u00B7 "+esc(g.cost):"")+"</span></div>";});
+      h+='<p class="note"><a href="../shopping/">Open the full gear search</a></p>';
+    }
     if(r.qr.length){
       h+='<h2 class="rh">Quick Reference</h2><div class="res">'+r.qr.map(function(t){return '<a class="rt" href="../quickref/#q='+encodeURIComponent(q)+'">'+esc(t)+"</a>";}).join("")+"</div>";
     }
@@ -195,7 +205,7 @@
         var cls=pg.id===cur?' class="cur"':"";
         if(pg.ext) h+='<li><a'+cls+' href="'+esc(pg.ext)+'">'+esc(pg.title)+' <span class="ext">↗</span></a></li>';
         else if(isStub(pg)) h+='<li><span class="soon">'+esc(pg.title)+" <small>soon</small></span></li>";
-        else h+='<li><a'+cls+' href="#/'+esc(pg.id)+'">'+esc(pg.title)+"</a></li>";
+        else h+='<li><a'+cls+' href="'+esc(ph(pg))+'">'+esc(pg.title)+"</a></li>";
       });
       h+="</ul></details>";
     });
@@ -204,11 +214,16 @@
 
   // ---------- views ----------
   function home(){
-    var h='<h1>Torchcrawl Rules</h1><p class="lead">The Beta 1.75 rules, searchable. Use the box above, or pick a chapter.</p><div class="cards">';
+    if(SCOPE==="services"){
+      var h='<h1>Shopping and Services</h1><p class="lead">The full rules text for shopping and services. To search items by name, see the <a href="../shopping/">gear catalog</a>. Use the box above, or pick a section.</p><div class="cards">';
+      readable.forEach(function(pg){h+='<a class="card" href="'+esc(ph(pg))+'"><h2>'+esc(pg.title)+"</h2></a>";});
+      return h+"</div>";
+    }
+    var h='<h1>Torchcrawl Rules</h1><p class="lead">The Beta 1.75 rules, searchable. Use the box above, or pick a chapter. Gear, herbs, services and retainers are under <a href="../shopping/">Shopping and Services</a> (item search) and <a href="../services/">its full text</a>.</p><div class="cards">';
     chapters.forEach(function(c){
       var first=c.pages.filter(function(p){return !isStub(p);})[0];
       if(!first) return;
-      h+='<a class="card" href="#/'+esc(first.id)+'"><h2>'+esc(c.title)+'</h2><div class="sub">'+c.pages.filter(listed).length+" sections</div></a>";
+      h+='<a class="card" href="'+esc(ph(first))+'"><h2>'+esc(c.title)+'</h2><div class="sub">'+c.pages.filter(listed).length+" sections</div></a>";
     });
     return h+"</div>";
   }
@@ -222,8 +237,8 @@
     }
     h+=pageHtml(pg,terms);
     h+='<nav class="pn">';
-    h+=i>0?'<a href="#/'+esc(readable[i-1].id)+'">← '+esc(readable[i-1].title)+"</a>":"<span></span>";
-    h+=i<readable.length-1?'<a href="#/'+esc(readable[i+1].id)+'">'+esc(readable[i+1].title)+" →</a>":"<span></span>";
+    h+=i>0?'<a href="'+esc(ph(readable[i-1]))+'">← '+esc(readable[i-1].title)+"</a>":"<span></span>";
+    h+=i<readable.length-1?'<a href="'+esc(ph(readable[i+1]))+'">'+esc(readable[i+1].title)+" →</a>":"<span></span>";
     return h+"</nav>";
   }
   function route(){
@@ -235,8 +250,9 @@
       qNow=decodeURIComponent(parts.slice(1).join("/")); $("q").value=qNow;
       main.innerHTML=searchHtml(qNow); sidebar(""); document.title="Search - Torchcrawl Rules"; window.scrollTo(0,0); return;
     }
-    if(!parts.length){ main.innerHTML=home(); sidebar(""); document.title="Rules - Torchcrawl"; window.scrollTo(0,0); return; }
+    if(!parts.length){ main.innerHTML=home(); sidebar(""); document.title=(SCOPE==="services"?"Shopping and Services":"Rules")+" - Torchcrawl"; window.scrollTo(0,0); return; }
     var pg=P[parts[0]];
+    if(pg&&secOf(pg)!==SCOPE){ location.replace(ph(pg,parts[1],q)); return; }
     if(!pg){ main.innerHTML='<h1>Not found</h1><p><a href="#/">Back to contents</a></p>'; sidebar(""); return; }
     main.innerHTML=pageView(pg,q); sidebar(pg.id); document.title=pg.title+" - Torchcrawl Rules";
     var el=parts[1]&&document.getElementById(parts[1]);
@@ -246,17 +262,18 @@
 
   // ---------- start ----------
   function get(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json();});}
-  Promise.all([get("../data/rules.json"),get("../data/spells.json").catch(function(){return null;}),get("../data/quickref.json").catch(function(){return null;})])
+  Promise.all([get("../data/rules.json"),get("../data/spells.json").catch(function(){return null;}),get("../data/quickref.json").catch(function(){return null;}),get("../data/gear.json").catch(function(){return null;})])
   .then(function(a){
-    R=a[0]; spells=a[1]?a[1].spells:[]; qr=a[2];
+    R=a[0]; spells=a[1]?a[1].spells:[]; qr=a[2]; gear=a[3]?a[3].items:[];
+    gear.forEach(function(g){g._t=((g.desc||[]).map(function(b){return (b.p||[]).map(function(n){return n.s||"";}).join("");}).join(" "))+" "+(g.contents||[]).map(function(c){return c[0];}).join(" ");});
     R.pages.forEach(function(p){P[p.id]=p;}); bm=R.bookmarks;
     var cm={};
     R.pages.forEach(function(p){
       if(!cm[p.chapter_id]){cm[p.chapter_id]={title:p.chapter,pages:[]};chapters.push(cm[p.chapter_id]);}
       cm[p.chapter_id].pages.push(p);
-      if(!isStub(p)) readable.push(p);
+      if(!isStub(p)&&secOf(p)===SCOPE) readable.push(p);
     });
-    chapters=chapters.filter(function(c){return c.pages.some(listed);});
+    chapters=chapters.filter(function(c){return c.pages.some(listed)&&(c.pages[0].chapter_id===SS)===(SCOPE==="services");});
     buildUnits();
     $("foot").textContent="From "+R.meta.source.replace(/\.docx$/,"")+". Generated automatically from the rules document.";
     route();
